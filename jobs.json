@@ -1,7 +1,241 @@
 {
- "updated": "2026-12-31T03:17:51+00:00",
- "count": 146,
+ "updated": "2027-01-01T03:17:33+00:00",
+ "count": 152,
  "jobs": [
+  {
+   "id": "kCGU7lEpNbmd5Yl",
+   "title": "Data Analyst",
+   "company": "CCO Certification",
+   "url": "https://aiapply.co/jobs/kCGU7lEpNbmd5Yl?l=2250f&utm_source=github&utm_medium=readme&utm_content=kCGU7lEpNbmd5Yl&utm_job_tier=2&utm_campaign=remote-data-analyst-jobs",
+   "remote": "Fully remote",
+   "states": [],
+   "salary_min": null,
+   "salary_max": null,
+   "salary_period": null,
+   "experience": "Mid",
+   "job_type": "Full-time",
+   "categories": [
+    "Data & Analytics"
+   ],
+   "skills": [
+    "Data analysis",
+    "Data automation",
+    "Data cleaning",
+    "Data reconciliation",
+    "Data validation",
+    "Database management",
+    "Microsoft Excel",
+    "Python",
+    "R",
+    "SQL"
+   ],
+   "posted": "2026-12-31T18:00:59Z"
+  },
+  {
+   "id": "3JW1rH8NbQpMk7J",
+   "title": "Director of Business Intelligence",
+   "company": "onX",
+   "url": "https://aiapply.co/jobs/3JW1rH8NbQpMk7J?l=2250f&utm_source=github&utm_medium=readme&utm_content=3JW1rH8NbQpMk7J&utm_job_tier=1&utm_campaign=remote-data-analyst-jobs",
+   "remote": "Fully remote",
+   "states": [],
+   "salary_min": 165000.0,
+   "salary_max": 206000.0,
+   "salary_period": "year",
+   "experience": "Director",
+   "job_type": "Full-time",
+   "categories": [
+    "Data & Analytics"
+   ],
+   "skills": [
+    "Analytical Data Modeling",
+    "Analytics Strategy",
+    "Business Intelligence",
+    "Cloud Data Warehousing",
+    "Dashboarding",
+    "Data Transformation",
+    "Experimentation",
+    "People Management",
+    "Resource Allocation",
+    "SQL"
+   ],
+   "posted": "2026-12-31T16:00:01Z"
+  },
+  {
+   "id": "sPNRwOjKulp4kyJ",
+   "title": "Business Intelligence Analyst",
+   "company": "onX",
+   "url": "https://aiapply.co/jobs/sPNRwOjKulp4kyJ?l=2250f&utm_source=github&utm_medium=readme&utm_content=sPNRwOjKulp4kyJ&utm_job_tier=1&utm_campaign=remote-data-analyst-jobs",
+   "remote": "Fully remote",
+   "states": [],
+   "salary_min": 130000.0,
+   "salary_max": 164000.0,
+   "salary_period": "year",
+   "experience": "Mid",
+   "job_type": "Full-time",
+   "categories": [
+    "Data & Analytics"
+   ],
+   "skills": [
+    "Analytics Engineering",
+    "Business Intelligence",
+    "Cloud Data Warehousing",
+    "Dashboard Development",
+    "Data Modeling",
+    "Data Quality Validation",
+    "Data Transformation",
+    "Self-Service Reporting",
+    "SQL",
+    "Statistical Analysis"
+   ],
+   "posted": "2026-12-31T16:00:01Z"
+  },
+  {
+   "id": "X5JxH7f0LmV6Fs4",
+   "title": "Business Analyst",
+   "company": "Keystone National Insurance Company",
+   "url": "https://aiapply.co/jobs/X5JxH7f0LmV6Fs4?l=2250f&utm_source=github&utm_medium=readme&utm_content=X5JxH7f0LmV6Fs4&utm_job_tier=3&utm_campaign=remote-data-analyst-jobs",
+   "remote": "Fully remote",
+   "states": [],
+   "salary_min": 80000.0,
+   "salary_max": 100000.0,
+   "salary_period": "year",
+   "experience": "Junior",
+   "job_type": "Full-time",
+   "categories": [
+    "Technology"
+   ],
+   "skills": [
+    "Business analysis",
+    "Business requirements gathering",
+    "Insurance industry knowledge",
+    "Product and application analysis",
+    "Software development lifecycle (SDLC)",
+    "Software requirements specification",
+    "Software testing",
+    "Stakeholder communication",
+    "Technical documentation",
+    "User acceptance testing"
+   ],
+   "posted": "2026-12-31T15:37:17Z"
+  },
+  {
+   "id": "4vrLHxXAibel2N5",
+   "title": "Provider Network Analyst",
+   "company": "Wellthy",
+   "url": "https://aiapply.co/jobs/4vrLHxXAibel2N5?l=2250f&utm_source=github&utm_medium=readme&utm_content=4vrLHxXAibel2N5&utm_job_tier=2&utm_campaign=remote-data-analyst-jobs",
+   "remote": "Fully remote",
+   "states": [],
+   "salary_min": 39520.0,
+   "salary_max": 49920.0,
+   "salary_period": "year",
+   "experience": "Mid",
+   "job_type": "Full-time",
+   "categories": [
+    "Data & Analytics"
+   ],
+   "skills": [
+    "CRM administration",
+    "Data analysis",
+    "Data cleaning",
+    "Data management",
+    "Data quality auditing",
+    "Data upload and migration",
+    "Database administration",
+    "Google Sheets",
+    "Microsoft Excel",
+    "Provider operations"
+   ],
+   "posted": "2026-12-31T15:27:41Z"
+  },
+  {
+   "id": "HSaH3v98UK2cy5Y",
+   "title": "Data Scientist / Senior Data Scientist",
+   "company": "DoorDash USA",
+   "url": "https://aiapply.co/jobs/HSaH3v98UK2cy5Y?l=e2aa6&utm_source=github&utm_medium=readme&utm_content=HSaH3v98UK2cy5Y&utm_job_tier=1&utm_campaign=remote-data-analyst-jobs",
+   "remote": "Fully remote",
+   "states": [
+    "NY"
+   ],
+   "salary_min": 124100.0,
+   "salary_max": 271000.0,
+   "salary_period": "year",
+   "experience": "Mid",
+   "job_type": "Full-time",
+   "categories": [
+    "Data & Analytics"
+   ],
+   "skills": [
+    "A/B Testing",
+    "cohort analysis",
+    "Data analysis",
+    "Data visualization",
+    "ETL",
+    "hypothesis testing",
+    "MATLAB",
+    "Python",
+    "R",
+    "regression models"
+   ],
+   "posted": "2026-12-31T10:20:17Z"
+  },
+  {
+   "id": "NBIUTgCmerfySwi",
+   "title": "Lead Technical Business Analyst (FHIR & Medicaid)",
+   "company": "Gainwell Technologies LLC",
+   "url": "https://aiapply.co/jobs/NBIUTgCmerfySwi?l=2250f&utm_source=github&utm_medium=readme&utm_content=NBIUTgCmerfySwi&utm_job_tier=4&utm_campaign=remote-data-analyst-jobs",
+   "remote": "Fully remote",
+   "states": [],
+   "salary_min": 77100.0,
+   "salary_max": 110200.0,
+   "salary_period": "year",
+   "experience": "Senior",
+   "job_type": "Full-time",
+   "categories": [
+    "Technology"
+   ],
+   "skills": [
+    "Data Mapping",
+    "Data Translation",
+    "FHIR API Design",
+    "FHIR Architecture",
+    "FHIR Profiling",
+    "FHIR R4",
+    "Healthcare Business Analysis",
+    "Medicaid",
+    "MMIS",
+    "Requirements Analysis"
+   ],
+   "posted": "2026-12-31T08:00:00Z"
+  },
+  {
+   "id": "6aKCMRH5JZ6Vhn3",
+   "title": "Senior Analyst of Medical Economics, Stars & Risk Adjustment",
+   "company": "Monogram Health",
+   "url": "https://aiapply.co/jobs/6aKCMRH5JZ6Vhn3?l=2250f&utm_source=github&utm_medium=readme&utm_content=6aKCMRH5JZ6Vhn3&utm_job_tier=1&utm_campaign=remote-data-analyst-jobs",
+   "remote": "Fully remote",
+   "states": [],
+   "salary_min": 105000.0,
+   "salary_max": 136000.0,
+   "salary_period": "year",
+   "experience": "Senior",
+   "job_type": "Full-time",
+   "categories": [
+    "Data & Analytics"
+   ],
+   "skills": [
+    "Data Modeling",
+    "Data Warehousing",
+    "DAX",
+    "Medicare Advantage",
+    "Power BI",
+    "Python",
+    "R",
+    "Risk Adjustment Analytics",
+    "SQL",
+    "Stars Ratings"
+   ],
+   "posted": "2026-12-31T00:48:11Z"
+  },
   {
    "id": "tAE6c9govkKdfj3",
    "title": "Senior Health Economist — CMS Research Data (VRDC)",
@@ -32,6 +266,650 @@
     "Statistical Analysis"
    ],
    "posted": "2026-12-31T00:39:36Z"
+  },
+  {
+   "id": "4vAWzQXAibel2N5",
+   "title": "Data Scientist I",
+   "company": "Centene Corporation",
+   "url": "https://aiapply.co/jobs/4vAWzQXAibel2N5?l=2250f&utm_source=github&utm_medium=readme&utm_content=4vAWzQXAibel2N5&utm_job_tier=4&utm_campaign=remote-data-analyst-jobs",
+   "remote": "Fully remote",
+   "states": [
+    "MO",
+    "FL"
+   ],
+   "salary_min": 70100.0,
+   "salary_max": 126200.0,
+   "salary_period": "year",
+   "experience": "Junior",
+   "job_type": "Full-time",
+   "categories": [
+    "Data & Analytics"
+   ],
+   "skills": [
+    "Big data analytics",
+    "Data acquisition and transformation",
+    "Data mining",
+    "Data modeling",
+    "Data science",
+    "Exploratory data analysis",
+    "Machine learning",
+    "Predictive modeling",
+    "Statistical modeling",
+    "Structured and unstructured data analysis"
+   ],
+   "posted": "2026-12-31T00:00:00Z"
+  },
+  {
+   "id": "4vrTNEXAibel2N5",
+   "title": "Azure Data Engineer",
+   "company": "Bright Vision Technologies",
+   "url": "https://aiapply.co/jobs/4vrTNEXAibel2N5?l=2250f&utm_source=github&utm_medium=readme&utm_content=4vrTNEXAibel2N5&utm_job_tier=3&utm_campaign=remote-data-analyst-jobs",
+   "remote": "Fully remote",
+   "states": [],
+   "salary_min": 115000.0,
+   "salary_max": 165000.0,
+   "salary_period": "year",
+   "experience": "Senior",
+   "job_type": "Full-time",
+   "categories": [
+    "Data & Analytics"
+   ],
+   "skills": [
+    "Azure Data Factory",
+    "Azure Data Lake Storage (ADLS)",
+    "Azure Databricks",
+    "Azure Synapse Analytics",
+    "Cloud Data Governance",
+    "Data Engineering",
+    "Data Modeling",
+    "ETL/ELT",
+    "Python",
+    "SQL"
+   ],
+   "posted": "2026-12-31T00:00:00Z"
+  },
+  {
+   "id": "4vsOBUXAibel2N5",
+   "title": "Director, Reporting and Analytics",
+   "company": "Centene Corporation",
+   "url": "https://aiapply.co/jobs/4vsOBUXAibel2N5?l=ece13&utm_source=github&utm_medium=readme&utm_content=4vsOBUXAibel2N5&utm_job_tier=4&utm_campaign=remote-data-analyst-jobs",
+   "remote": "Fully remote",
+   "states": [
+    "NJ"
+   ],
+   "salary_min": 134600.0,
+   "salary_max": 249000.0,
+   "salary_period": "year",
+   "experience": "Director",
+   "job_type": "Full-time",
+   "categories": [
+    "Data & Analytics"
+   ],
+   "skills": [
+    "Business analytics",
+    "Customer database analytics",
+    "Customer segmentation",
+    "Data analysis",
+    "Healthcare analytics",
+    "Managed care",
+    "Marketing analytics",
+    "Predictive analytics",
+    "Reporting and business intelligence",
+    "Statistical modeling"
+   ],
+   "posted": "2026-12-31T00:00:00Z"
+  },
+  {
+   "id": "9cMHd8NjJ4ct8XA",
+   "title": "Tableau Developer",
+   "company": "Bright Vision Technologies",
+   "url": "https://aiapply.co/jobs/9cMHd8NjJ4ct8XA?l=2250f&utm_source=github&utm_medium=readme&utm_content=9cMHd8NjJ4ct8XA&utm_job_tier=3&utm_campaign=remote-data-analyst-jobs",
+   "remote": "Fully remote",
+   "states": [],
+   "salary_min": 115000.0,
+   "salary_max": 165000.0,
+   "salary_period": "year",
+   "experience": "Mid",
+   "job_type": "Full-time",
+   "categories": [
+    "Data & Analytics"
+   ],
+   "skills": [
+    "Calculated Fields",
+    "Dashboards",
+    "Data Extracts",
+    "Data Integration",
+    "Data Modeling",
+    "Data Quality",
+    "Data Visualization",
+    "ETL/ELT",
+    "SQL",
+    "Tableau"
+   ],
+   "posted": "2026-12-31T00:00:00Z"
+  },
+  {
+   "id": "Fw9aBDsW4tE9fDr",
+   "title": "Senior Manager, Pricing and Analytics",
+   "company": "Jobgether",
+   "url": "https://aiapply.co/jobs/Fw9aBDsW4tE9fDr?l=2250f&utm_source=github&utm_medium=readme&utm_content=Fw9aBDsW4tE9fDr&utm_job_tier=3&utm_campaign=remote-data-analyst-jobs",
+   "remote": "Fully remote",
+   "states": [],
+   "salary_min": 113962.0,
+   "salary_max": 178067.0,
+   "salary_period": "year",
+   "experience": "Manager",
+   "job_type": "Full-time",
+   "categories": [
+    "Management & Leadership"
+   ],
+   "skills": [
+    "Business Intelligence",
+    "Dashboard Development",
+    "Data Analysis",
+    "Financial Analysis",
+    "Margin Management",
+    "Microsoft Access",
+    "Microsoft Excel",
+    "People Management",
+    "Pricing Strategy",
+    "SQL"
+   ],
+   "posted": "2026-12-31T00:00:00Z"
+  },
+  {
+   "id": "IVUggSoptMhoKUB",
+   "title": "Director, Analytic Services - Forsyth Health",
+   "company": "Jobgether",
+   "url": "https://aiapply.co/jobs/IVUggSoptMhoKUB?l=2250f&utm_source=github&utm_medium=readme&utm_content=IVUggSoptMhoKUB&utm_job_tier=3&utm_campaign=remote-data-analyst-jobs",
+   "remote": "Fully remote",
+   "states": [],
+   "salary_min": 157700.0,
+   "salary_max": 262800.0,
+   "salary_period": "year",
+   "experience": "Director",
+   "job_type": "Full-time",
+   "categories": [
+    "Data & Analytics"
+   ],
+   "skills": [
+    "Data Analysis",
+    "Data Modeling",
+    "Healthcare Analytics",
+    "Patient Longitudinal Data",
+    "Predictive Modeling",
+    "Project Management",
+    "Real-World Data (RWD) Analytics",
+    "Reporting and Business Intelligence",
+    "SQL",
+    "Team Leadership"
+   ],
+   "posted": "2026-12-31T00:00:00Z"
+  },
+  {
+   "id": "MYS3Yk11NQXPdh5",
+   "title": "Data System Engineer",
+   "company": "Jobgether",
+   "url": "https://aiapply.co/jobs/MYS3Yk11NQXPdh5?l=2250f&utm_source=github&utm_medium=readme&utm_content=MYS3Yk11NQXPdh5&utm_job_tier=3&utm_campaign=remote-data-analyst-jobs",
+   "remote": "Fully remote",
+   "states": [
+    "IN"
+   ],
+   "salary_min": 82931.74,
+   "salary_max": 114031.14,
+   "salary_period": "year",
+   "experience": "Senior",
+   "job_type": "Full-time",
+   "categories": [
+    "Data & Analytics"
+   ],
+   "skills": [
+    "Automated Testing",
+    "Azure DevOps",
+    "CI/CD",
+    "Data Engineering",
+    "Git",
+    "GitHub Actions",
+    "Infrastructure as Code",
+    "Microsoft Fabric",
+    "Release Management",
+    "SQL Server"
+   ],
+   "posted": "2026-12-31T00:00:00Z"
+  },
+  {
+   "id": "RMf3LWV0PtgE5as",
+   "title": "Supervisor, Coding Analytics",
+   "company": "Centene Corporation",
+   "url": "https://aiapply.co/jobs/RMf3LWV0PtgE5as?l=44e66&utm_source=github&utm_medium=readme&utm_content=RMf3LWV0PtgE5as&utm_job_tier=3&utm_campaign=remote-data-analyst-jobs",
+   "remote": "Fully remote",
+   "states": [
+    "MO",
+    "FL"
+   ],
+   "salary_min": 70100.0,
+   "salary_max": 126200.0,
+   "salary_period": "year",
+   "experience": "Manager",
+   "job_type": "Full-time",
+   "categories": [
+    "Healthcare"
+   ],
+   "skills": [
+    "Claims analysis",
+    "Code editing systems",
+    "Coding compliance",
+    "CPT coding",
+    "Healthcare operations",
+    "Medical coding",
+    "Productivity management",
+    "Provider appeals",
+    "Quality assurance",
+    "Team management"
+   ],
+   "posted": "2026-12-31T00:00:00Z"
+  },
+  {
+   "id": "RMfbZpV0PtgE5as",
+   "title": "Analytics Manager, Revenue Operations (ROPS)",
+   "company": "DaVita Kidney Care",
+   "url": "https://aiapply.co/jobs/RMfbZpV0PtgE5as?l=cf4f7&utm_source=github&utm_medium=readme&utm_content=RMfbZpV0PtgE5as&utm_job_tier=3&utm_campaign=remote-data-analyst-jobs",
+   "remote": "Fully remote",
+   "states": [
+    "CO"
+   ],
+   "salary_min": 78000.0,
+   "salary_max": 119000.0,
+   "salary_period": "year",
+   "experience": "Manager",
+   "job_type": "Full-time",
+   "categories": [
+    "Data & Analytics"
+   ],
+   "skills": [
+    "Analytical project management",
+    "Business analytics",
+    "Data visualization",
+    "Executive communication",
+    "Microsoft Excel",
+    "People management",
+    "Relational databases",
+    "Revenue cycle operations",
+    "SQL",
+    "Tableau"
+   ],
+   "posted": "2026-12-31T00:00:00Z"
+  },
+  {
+   "id": "RMfjByV0PtgE5as",
+   "title": "Senior Data Analyst I / II",
+   "company": "Jobgether",
+   "url": "https://aiapply.co/jobs/RMfjByV0PtgE5as?l=2250f&utm_source=github&utm_medium=readme&utm_content=RMfjByV0PtgE5as&utm_job_tier=3&utm_campaign=remote-data-analyst-jobs",
+   "remote": "Fully remote",
+   "states": [],
+   "salary_min": 105000.0,
+   "salary_max": 180000.0,
+   "salary_period": "year",
+   "experience": "Senior",
+   "job_type": "Full-time",
+   "categories": [
+    "Data & Analytics"
+   ],
+   "skills": [
+    "Analytical Frameworks",
+    "Business Intelligence",
+    "Dashboarding",
+    "Data Analysis",
+    "Data Governance",
+    "Data Quality",
+    "Data Validation",
+    "Python",
+    "Reporting",
+    "SQL"
+   ],
+   "posted": "2026-12-31T00:00:00Z"
+  },
+  {
+   "id": "S7esT8abf0EVMZP",
+   "title": "Business Analyst - Remote / Montana",
+   "company": "Gainwell Technologies LLC",
+   "url": "https://aiapply.co/jobs/S7esT8abf0EVMZP?l=2250f&utm_source=github&utm_medium=readme&utm_content=S7esT8abf0EVMZP&utm_job_tier=3&utm_campaign=remote-data-analyst-jobs",
+   "remote": "Fully remote",
+   "states": [
+    "OH"
+   ],
+   "salary_min": 51900.0,
+   "salary_max": 74200.0,
+   "salary_period": "year",
+   "experience": "Mid",
+   "job_type": "Full-time",
+   "categories": [
+    "Technology"
+   ],
+   "skills": [
+    "Business Analysis",
+    "Business Process Reengineering",
+    "Data Modeling",
+    "Microsoft Excel",
+    "Microsoft Visio",
+    "Power BI",
+    "Process Modeling",
+    "Requirements Analysis",
+    "Software Testing",
+    "SQL"
+   ],
+   "posted": "2026-12-31T00:00:00Z"
+  },
+  {
+   "id": "U6nBFmOp0D9tNk4",
+   "title": "Analytics Engineer, Highland Capital Brokerage",
+   "company": "Osaic",
+   "url": "https://aiapply.co/jobs/U6nBFmOp0D9tNk4?l=2250f&utm_source=github&utm_medium=readme&utm_content=U6nBFmOp0D9tNk4&utm_job_tier=1&utm_campaign=remote-data-analyst-jobs",
+   "remote": "Fully remote",
+   "states": [],
+   "salary_min": 95000.0,
+   "salary_max": 115000.0,
+   "salary_period": "year",
+   "experience": "Mid",
+   "job_type": "Full-time",
+   "categories": [
+    "Data & Analytics"
+   ],
+   "skills": [
+    "Azure Data Factory",
+    "Azure Data Warehouse",
+    "Azure SQL",
+    "DAX",
+    "ETL",
+    "Fivetran",
+    "Power BI",
+    "Snowflake",
+    "SQL",
+    "SQL Server"
+   ],
+   "posted": "2026-12-31T00:00:00Z"
+  },
+  {
+   "id": "U6nBQ1Op0D9tNk4",
+   "title": "Data Analyst",
+   "company": "Bright Vision Technologies",
+   "url": "https://aiapply.co/jobs/U6nBQ1Op0D9tNk4?l=2250f&utm_source=github&utm_medium=readme&utm_content=U6nBQ1Op0D9tNk4&utm_job_tier=3&utm_campaign=remote-data-analyst-jobs",
+   "remote": "Fully remote",
+   "states": [],
+   "salary_min": 115000.0,
+   "salary_max": 165000.0,
+   "salary_period": "year",
+   "experience": "Senior",
+   "job_type": "Full-time",
+   "categories": [
+    "Data & Analytics"
+   ],
+   "skills": [
+    "Data modeling",
+    "Data profiling",
+    "Data validation",
+    "Data visualization",
+    "ETL/ELT",
+    "Excel",
+    "KPI definition",
+    "Reporting",
+    "SQL",
+    "Stakeholder analysis"
+   ],
+   "posted": "2026-12-31T00:00:00Z"
+  },
+  {
+   "id": "U6sARbOp0D9tNk4",
+   "title": "Business Analyst III",
+   "company": "CareOregon",
+   "url": "https://aiapply.co/jobs/U6sARbOp0D9tNk4?l=2250f&utm_source=github&utm_medium=readme&utm_content=U6sARbOp0D9tNk4&utm_job_tier=1&utm_campaign=remote-data-analyst-jobs",
+   "remote": "Fully remote",
+   "states": [
+    "DC",
+    "ID",
+    "AZ",
+    "UT",
+    "OR",
+    "MT",
+    "WI"
+   ],
+   "salary_min": 102330.0,
+   "salary_max": 125070.0,
+   "salary_period": "year",
+   "experience": "Senior",
+   "job_type": "Full-time",
+   "categories": [
+    "Consulting"
+   ],
+   "skills": [
+    "Business Analysis",
+    "Business Case Development",
+    "Business Process Improvement",
+    "Data Analysis",
+    "Portfolio Management",
+    "Requirements Elicitation",
+    "Requirements Management",
+    "Risk Management",
+    "Stakeholder Management",
+    "Strategic Planning"
+   ],
+   "posted": "2026-12-31T00:00:00Z"
+  },
+  {
+   "id": "X5JcN8f0LmV6Fs4",
+   "title": "Senior Business Analyst - Remote / Montana",
+   "company": "Gainwell Technologies LLC",
+   "url": "https://aiapply.co/jobs/X5JcN8f0LmV6Fs4?l=b7e9e&utm_source=github&utm_medium=readme&utm_content=X5JcN8f0LmV6Fs4&utm_job_tier=3&utm_campaign=remote-data-analyst-jobs",
+   "remote": "Fully remote",
+   "states": [
+    "OH",
+    "MT"
+   ],
+   "salary_min": 64900.0,
+   "salary_max": 92700.0,
+   "salary_period": "year",
+   "experience": "Senior",
+   "job_type": "Full-time",
+   "categories": [
+    "Technology"
+   ],
+   "skills": [
+    "Business analysis",
+    "Business process analysis",
+    "Business requirements documentation",
+    "Change management",
+    "Client communication",
+    "IT service management",
+    "Medicaid",
+    "Medicare",
+    "Process improvement",
+    "Requirements gathering"
+   ],
+   "posted": "2026-12-31T00:00:00Z"
+  },
+  {
+   "id": "cgYfthBRKEhUZTx",
+   "title": "AI Governance/Model Assurance Specialist - Secret",
+   "company": "Jobgether",
+   "url": "https://aiapply.co/jobs/cgYfthBRKEhUZTx?l=b2a9f&utm_source=github&utm_medium=readme&utm_content=cgYfthBRKEhUZTx&utm_job_tier=4&utm_campaign=remote-data-analyst-jobs",
+   "remote": "Fully remote",
+   "states": [
+    "WV",
+    "VA"
+   ],
+   "salary_min": null,
+   "salary_max": null,
+   "salary_period": null,
+   "experience": "Senior",
+   "job_type": "Full-time",
+   "categories": [
+    "Data & Analytics"
+   ],
+   "skills": [
+    "AI governance",
+    "Machine learning",
+    "MLOps",
+    "Model assurance",
+    "Model monitoring",
+    "Model validation",
+    "Python",
+    "R",
+    "scikit-learn",
+    "SQL"
+   ],
+   "posted": "2026-12-31T00:00:00Z"
+  },
+  {
+   "id": "df8cE0UdJQVyuvj",
+   "title": "AWS Data Engineer",
+   "company": "Bright Vision Technologies",
+   "url": "https://aiapply.co/jobs/df8cE0UdJQVyuvj?l=2250f&utm_source=github&utm_medium=readme&utm_content=df8cE0UdJQVyuvj&utm_job_tier=3&utm_campaign=remote-data-analyst-jobs",
+   "remote": "Fully remote",
+   "states": [],
+   "salary_min": 115000.0,
+   "salary_max": 165000.0,
+   "salary_period": "year",
+   "experience": "Senior",
+   "job_type": "Full-time",
+   "categories": [
+    "Data & Analytics"
+   ],
+   "skills": [
+    "Amazon Athena",
+    "Amazon EMR",
+    "Amazon Redshift",
+    "AWS Glue",
+    "AWS Lake Formation",
+    "AWS S3",
+    "Data engineering",
+    "Data pipeline orchestration",
+    "Python",
+    "SQL"
+   ],
+   "posted": "2026-12-31T00:00:00Z"
+  },
+  {
+   "id": "eX3Ejmd5D1kZWBM",
+   "title": "Business Analyst IV Healthcare Analytics",
+   "company": "Centene Corporation",
+   "url": "https://aiapply.co/jobs/eX3Ejmd5D1kZWBM?l=2250f&utm_source=github&utm_medium=readme&utm_content=eX3Ejmd5D1kZWBM&utm_job_tier=4&utm_campaign=remote-data-analyst-jobs",
+   "remote": "Fully remote",
+   "states": [
+    "MO",
+    "FL"
+   ],
+   "salary_min": null,
+   "salary_max": null,
+   "salary_period": null,
+   "experience": "Senior",
+   "job_type": "Full-time",
+   "categories": [
+    "Data & Analytics"
+   ],
+   "skills": [
+    "Business Analysis",
+    "Business Process Improvement",
+    "Data Analysis",
+    "Data Integration",
+    "Data Validation",
+    "Requirements Analysis",
+    "Risk Analysis",
+    "SQL",
+    "Stakeholder Management",
+    "User Acceptance Testing"
+   ],
+   "posted": "2026-12-31T00:00:00Z"
+  },
+  {
+   "id": "iOthzWlmuFbQSGE",
+   "title": "Business Analyst, Revenue Operations",
+   "company": "DaVita Kidney Care",
+   "url": "https://aiapply.co/jobs/iOthzWlmuFbQSGE?l=5cca3&utm_source=github&utm_medium=readme&utm_content=iOthzWlmuFbQSGE&utm_job_tier=2&utm_campaign=remote-data-analyst-jobs",
+   "remote": "Fully remote",
+   "states": [
+    "TN"
+   ],
+   "salary_min": 57784.0,
+   "salary_max": 85000.0,
+   "salary_period": "year",
+   "experience": "Junior",
+   "job_type": "Full-time",
+   "categories": [
+    "Data & Analytics"
+   ],
+   "skills": [
+    "Analytical modeling",
+    "Business analysis",
+    "Communication",
+    "Microsoft Excel",
+    "Microsoft PowerPoint",
+    "Problem solving",
+    "Process improvement",
+    "Project management",
+    "Quantitative analysis",
+    "SQL"
+   ],
+   "posted": "2026-12-31T00:00:00Z"
+  },
+  {
+   "id": "iOwQRTlmuFbQSGE",
+   "title": "Business Analyst IV Claims Analysis",
+   "company": "Centene Corporation",
+   "url": "https://aiapply.co/jobs/iOwQRTlmuFbQSGE?l=5d3c3&utm_source=github&utm_medium=readme&utm_content=iOwQRTlmuFbQSGE&utm_job_tier=3&utm_campaign=remote-data-analyst-jobs",
+   "remote": "Fully remote",
+   "states": [
+    "CA"
+   ],
+   "salary_min": 87700.0,
+   "salary_max": 157800.0,
+   "salary_period": "year",
+   "experience": "Senior",
+   "job_type": "Full-time",
+   "categories": [
+    "Data & Analytics"
+   ],
+   "skills": [
+    "Advanced Excel",
+    "Claims Lifecycle",
+    "Claims Processing",
+    "Data Analysis",
+    "Healthcare Claims Operations",
+    "Operational Performance Reporting",
+    "Process Improvement",
+    "Remediation Planning",
+    "Root Cause Analysis",
+    "SQL"
+   ],
+   "posted": "2026-12-31T00:00:00Z"
+  },
+  {
+   "id": "j3CpoHAWIFAl3OE",
+   "title": "Ab Initio Developer",
+   "company": "Bright Vision Technologies",
+   "url": "https://aiapply.co/jobs/j3CpoHAWIFAl3OE?l=2250f&utm_source=github&utm_medium=readme&utm_content=j3CpoHAWIFAl3OE&utm_job_tier=3&utm_campaign=remote-data-analyst-jobs",
+   "remote": "Fully remote",
+   "states": [],
+   "salary_min": 115000.0,
+   "salary_max": 165000.0,
+   "salary_period": "year",
+   "experience": "Mid",
+   "job_type": "Full-time",
+   "categories": [
+    "Data & Analytics"
+   ],
+   "skills": [
+    "Ab Initio EME",
+    "Ab Initio GDE",
+    "Ab Initio Graphs",
+    "Batch Operations",
+    "Data Engineering",
+    "Data Modeling",
+    "Data Transformation",
+    "Parallel Processing",
+    "SQL",
+    "Unix/Linux Scripting"
+   ],
+   "posted": "2026-12-31T00:00:00Z"
   },
   {
    "id": "cgYyQNBRKEhUZTx",
@@ -95,7 +973,7 @@
    "id": "l4PvUle14Z6kH9Y",
    "title": "Data Engineer",
    "company": "Lean TECHniques",
-   "url": "https://aiapply.co/jobs/l4PvUle14Z6kH9Y?l=2250f&utm_source=github&utm_medium=readme&utm_content=l4PvUle14Z6kH9Y&utm_job_tier=4&utm_campaign=remote-data-analyst-jobs",
+   "url": "https://aiapply.co/jobs/l4PvUle14Z6kH9Y?l=2250f&utm_source=github&utm_medium=readme&utm_content=l4PvUle14Z6kH9Y&utm_job_tier=1&utm_campaign=remote-data-analyst-jobs",
    "remote": "Fully remote",
    "states": [
     "IA"
@@ -123,39 +1001,68 @@
    "posted": "2026-12-30T21:02:19Z"
   },
   {
-   "id": "5zDnXcSbcJW06oy",
-   "title": "Data Scientist (Healthcare)",
-   "company": "Abacus Insights",
-   "url": "https://aiapply.co/jobs/5zDnXcSbcJW06oy?l=2250f&utm_source=github&utm_medium=readme&utm_content=5zDnXcSbcJW06oy&utm_job_tier=4&utm_campaign=remote-data-analyst-jobs",
+   "id": "4vrIaUXAibel2N5",
+   "title": "Marketing Associate III / Web Analytics & Conversion Optimization Manager",
+   "company": "Linda Werner & Associates",
+   "url": "https://aiapply.co/jobs/4vrIaUXAibel2N5?l=2250f&utm_source=github&utm_medium=readme&utm_content=4vrIaUXAibel2N5&utm_job_tier=2&utm_campaign=remote-data-analyst-jobs",
    "remote": "Fully remote",
    "states": [],
    "salary_min": null,
    "salary_max": null,
    "salary_period": null,
    "experience": "Senior",
+   "job_type": "Contract",
+   "categories": [
+    "Marketing"
+   ],
+   "skills": [
+    "A/B testing",
+    "Attribution analysis",
+    "Conversion rate optimization",
+    "Event tracking",
+    "Experiment design",
+    "Funnel analysis",
+    "Google Analytics 4 (GA4)",
+    "Web analytics",
+    "Website analytics",
+    "WordPress"
+   ],
+   "posted": "2026-12-30T19:55:47Z"
+  },
+  {
+   "id": "xTqarRcT9esXfSL",
+   "title": "Data Scientist",
+   "company": "SageSure",
+   "url": "https://aiapply.co/jobs/xTqarRcT9esXfSL?l=2250f&utm_source=github&utm_medium=readme&utm_content=xTqarRcT9esXfSL&utm_job_tier=1&utm_campaign=remote-data-analyst-jobs",
+   "remote": "Fully remote",
+   "states": [],
+   "salary_min": 98438.0,
+   "salary_max": 147657.0,
+   "salary_period": "year",
+   "experience": "Senior",
    "job_type": "Full-time",
    "categories": [
     "Data & Analytics"
    ],
    "skills": [
-    "Data Cleaning",
-    "Feature Engineering",
-    "Forecasting",
-    "Healthcare Data",
-    "Machine Learning",
-    "Model Evaluation",
-    "Predictive Modeling",
-    "Python",
+    "AI and Generative AI technologies",
+    "C# or .NET",
+    "Data pipelines",
+    "Geospatial analytics",
+    "GIS platforms (e.g., ESRI ArcGIS)",
+    "Machine learning",
+    "Predictive analytics",
+    "Software development",
     "SQL",
-    "Statistical Analysis"
+    "Statistical modeling"
    ],
-   "posted": "2026-12-30T19:02:54Z"
+   "posted": "2026-12-30T19:55:44Z"
   },
   {
    "id": "NB1cW7CmerfySwi",
    "title": "ETL/Data Integration Developer (Remote Opportunity)",
    "company": "Mind Computing",
-   "url": "https://aiapply.co/jobs/NB1cW7CmerfySwi?l=2250f&utm_source=github&utm_medium=readme&utm_content=NB1cW7CmerfySwi&utm_job_tier=3&utm_campaign=remote-data-analyst-jobs",
+   "url": "https://aiapply.co/jobs/NB1cW7CmerfySwi?l=2250f&utm_source=github&utm_medium=readme&utm_content=NB1cW7CmerfySwi&utm_job_tier=1&utm_campaign=remote-data-analyst-jobs",
    "remote": "Fully remote",
    "states": [],
    "salary_min": 105000.0,
@@ -179,35 +1086,6 @@
     "X12 transaction standards"
    ],
    "posted": "2026-12-30T16:30:17Z"
-  },
-  {
-   "id": "fSD5Zd6aTSO7Zzj",
-   "title": "Senior Manager, Data Engineering",
-   "company": "Pearson",
-   "url": "https://aiapply.co/jobs/fSD5Zd6aTSO7Zzj?l=2250f&utm_source=github&utm_medium=readme&utm_content=fSD5Zd6aTSO7Zzj&utm_job_tier=3&utm_campaign=remote-data-analyst-jobs",
-   "remote": "Fully remote",
-   "states": [],
-   "salary_min": 135000.0,
-   "salary_max": 165000.0,
-   "salary_period": "year",
-   "experience": "Manager",
-   "job_type": "Full-time",
-   "categories": [
-    "Data & Analytics"
-   ],
-   "skills": [
-    "Business intelligence",
-    "Data modeling",
-    "DAX",
-    "Power BI",
-    "Power BI Service administration",
-    "Reporting and analytics",
-    "Roadmap planning",
-    "SQL",
-    "Stakeholder management",
-    "Team leadership"
-   ],
-   "posted": "2026-12-30T15:58:59Z"
   },
   {
    "id": "9cMC0nNjJ4ct8XA",
@@ -242,7 +1120,7 @@
    "id": "qUyeSxiCK0LFpYS",
    "title": "Data Engineer - Data Bricks",
    "company": "Angel Studios Inc",
-   "url": "https://aiapply.co/jobs/qUyeSxiCK0LFpYS?l=2250f&utm_source=github&utm_medium=readme&utm_content=qUyeSxiCK0LFpYS&utm_job_tier=3&utm_campaign=remote-data-analyst-jobs",
+   "url": "https://aiapply.co/jobs/qUyeSxiCK0LFpYS?l=2250f&utm_source=github&utm_medium=readme&utm_content=qUyeSxiCK0LFpYS&utm_job_tier=2&utm_campaign=remote-data-analyst-jobs",
    "remote": "Fully remote",
    "states": [],
    "salary_min": 148000.0,
@@ -271,7 +1149,7 @@
    "id": "4vb4cLXAibel2N5",
    "title": "Power BI Developer",
    "company": "Datavail",
-   "url": "https://aiapply.co/jobs/4vb4cLXAibel2N5?l=2250f&utm_source=github&utm_medium=readme&utm_content=4vb4cLXAibel2N5&utm_job_tier=1&utm_campaign=remote-data-analyst-jobs",
+   "url": "https://aiapply.co/jobs/4vb4cLXAibel2N5?l=2250f&utm_source=github&utm_medium=readme&utm_content=4vb4cLXAibel2N5&utm_job_tier=4&utm_campaign=remote-data-analyst-jobs",
    "remote": "Fully remote",
    "states": [],
    "salary_min": null,
@@ -297,10 +1175,39 @@
    "posted": "2026-12-30T13:50:37Z"
   },
   {
+   "id": "HI9G9mv98UK2cy5",
+   "title": "Data Engineering Intern (Remote)",
+   "company": "Wurl",
+   "url": "https://aiapply.co/jobs/HI9G9mv98UK2cy5?l=2250f&utm_source=github&utm_medium=readme&utm_content=HI9G9mv98UK2cy5&utm_job_tier=1&utm_campaign=remote-data-analyst-jobs",
+   "remote": "Fully remote",
+   "states": [],
+   "salary_min": null,
+   "salary_max": null,
+   "salary_period": null,
+   "experience": "Trainee",
+   "job_type": "Internship",
+   "categories": [
+    "Data & Analytics"
+   ],
+   "skills": [
+    "AWS",
+    "Cloud Computing",
+    "Data Consistency",
+    "Data Ingestion",
+    "Data Validation",
+    "Database Management",
+    "ETL",
+    "Monitoring and Alerting",
+    "Python",
+    "SQL"
+   ],
+   "posted": "2026-12-30T10:21:50Z"
+  },
+  {
    "id": "9cpEmnNjJ4ct8XA",
    "title": "Lead Clinical Application Analyst",
    "company": "Atlantic Health System",
-   "url": "https://aiapply.co/jobs/9cpEmnNjJ4ct8XA?l=2250f&utm_source=github&utm_medium=readme&utm_content=9cpEmnNjJ4ct8XA&utm_job_tier=3&utm_campaign=remote-data-analyst-jobs",
+   "url": "https://aiapply.co/jobs/9cpEmnNjJ4ct8XA?l=2250f&utm_source=github&utm_medium=readme&utm_content=9cpEmnNjJ4ct8XA&utm_job_tier=1&utm_campaign=remote-data-analyst-jobs",
    "remote": "Fully remote",
    "states": [],
    "salary_min": 104312.0,
@@ -324,6 +1231,37 @@
     "Requirements gathering"
    ],
    "posted": "2026-12-30T09:14:03Z"
+  },
+  {
+   "id": "qUANCmiCK0LFpYS",
+   "title": "Quality Control & Reporting Specialist - Alaska",
+   "company": "Gainwell Technologies LLC",
+   "url": "https://aiapply.co/jobs/qUANCmiCK0LFpYS?l=2250f&utm_source=github&utm_medium=readme&utm_content=qUANCmiCK0LFpYS&utm_job_tier=3&utm_campaign=remote-data-analyst-jobs",
+   "remote": "Fully remote",
+   "states": [
+    "OH"
+   ],
+   "salary_min": 59500.0,
+   "salary_max": 85000.0,
+   "salary_period": "year",
+   "experience": "Mid",
+   "job_type": "Full-time",
+   "categories": [
+    "Data & Analytics"
+   ],
+   "skills": [
+    "Business intelligence",
+    "Dashboard development",
+    "Data analysis",
+    "Data validation",
+    "KPI development",
+    "Python",
+    "Quality assurance",
+    "Quality control",
+    "Reporting",
+    "SQL"
+   ],
+   "posted": "2026-12-30T08:00:00Z"
   },
   {
    "id": "zZOaiZ76wJ1N7Bj",
@@ -358,7 +1296,7 @@
    "id": "df3llCUdJQVyuvj",
    "title": "Principal Full-Stack Data Scientist  - Foundational Models",
    "company": "Stitch Fix",
-   "url": "https://aiapply.co/jobs/df3llCUdJQVyuvj?l=2250f&utm_source=github&utm_medium=readme&utm_content=df3llCUdJQVyuvj&utm_job_tier=3&utm_campaign=remote-data-analyst-jobs",
+   "url": "https://aiapply.co/jobs/df3llCUdJQVyuvj?l=2250f&utm_source=github&utm_medium=readme&utm_content=df3llCUdJQVyuvj&utm_job_tier=1&utm_campaign=remote-data-analyst-jobs",
    "remote": "Fully remote",
    "states": [],
    "salary_min": 200000.0,
@@ -382,6 +1320,52 @@
     "TensorFlow"
    ],
    "posted": "2026-12-30T00:06:25Z"
+  },
+  {
+   "id": "4vPg5YXAibel2N5",
+   "title": "Staff Product Analyst, Care",
+   "company": "Fuze Health",
+   "url": "https://aiapply.co/jobs/4vPg5YXAibel2N5?l=2250f&utm_source=github&utm_medium=readme&utm_content=4vPg5YXAibel2N5&utm_job_tier=2&utm_campaign=remote-data-analyst-jobs",
+   "remote": "Fully remote",
+   "states": [
+    "SC",
+    "NY",
+    "TN",
+    "MO",
+    "TX",
+    "CO",
+    "MD",
+    "FL",
+    "KS",
+    "AR",
+    "AZ",
+    "OR",
+    "NC",
+    "NJ",
+    "PA",
+    "CA"
+   ],
+   "salary_min": 140000.0,
+   "salary_max": 175000.0,
+   "salary_period": "year",
+   "experience": "Senior",
+   "job_type": "Full-time",
+   "categories": [
+    "Data & Analytics"
+   ],
+   "skills": [
+    "Business Intelligence",
+    "Dashboard Development",
+    "Data Analysis",
+    "Data Modeling",
+    "Data Visualization",
+    "ETL",
+    "Looker",
+    "Python",
+    "SQL",
+    "Tableau"
+   ],
+   "posted": "2026-12-30T00:00:00Z"
   },
   {
    "id": "5zifBiSbcJW06oy",
@@ -416,6 +1400,35 @@
    "posted": "2026-12-30T00:00:00Z"
   },
   {
+   "id": "9c7r2mNjJ4ct8XA",
+   "title": "Senior Research SAS Programmer/Analyst",
+   "company": "Mass General Brigham",
+   "url": "https://aiapply.co/jobs/9c7r2mNjJ4ct8XA?l=2250f&utm_source=github&utm_medium=readme&utm_content=9c7r2mNjJ4ct8XA&utm_job_tier=4&utm_campaign=remote-data-analyst-jobs",
+   "remote": "Fully remote",
+   "states": [],
+   "salary_min": 79560.0,
+   "salary_max": 115720.8,
+   "salary_period": "year",
+   "experience": "Senior",
+   "job_type": "Full-time",
+   "categories": [
+    "Data & Analytics"
+   ],
+   "skills": [
+    "Cohort construction",
+    "Data cleaning",
+    "Data management",
+    "Healthcare data analysis",
+    "Longitudinal data",
+    "Python",
+    "R",
+    "SAS",
+    "SQL",
+    "Statistical analysis"
+   ],
+   "posted": "2026-12-30T00:00:00Z"
+  },
+  {
    "id": "9cMCRTNjJ4ct8XA",
    "title": "Organ Transplant Data Analyst",
    "company": "UW Health",
@@ -446,7 +1459,7 @@
   },
   {
    "id": "BF2sgEW6dDpi3xf",
-   "title": "Finance Data Analytics Specialist (remote)",
+   "title": "Finance Data Analytics Specialist (Remote)",
    "company": "UPS Supply Chain Solutions",
    "url": "https://aiapply.co/jobs/BF2sgEW6dDpi3xf?l=2250f&utm_source=github&utm_medium=readme&utm_content=BF2sgEW6dDpi3xf&utm_job_tier=1&utm_campaign=remote-data-analyst-jobs",
    "remote": "Fully remote",
@@ -473,34 +1486,60 @@
    "posted": "2026-12-30T00:00:00Z"
   },
   {
-   "id": "ELRo6iQKhbTAsUM",
-   "title": "Data Analyst II Healthcare Analytics",
-   "company": "Centene Corporation",
-   "url": "https://aiapply.co/jobs/ELRo6iQKhbTAsUM?l=2250f&utm_source=github&utm_medium=readme&utm_content=ELRo6iQKhbTAsUM&utm_job_tier=4&utm_campaign=remote-data-analyst-jobs",
+   "id": "CBEJ2VLrY6A4SNv",
+   "title": "Senior Data Platform Administrator",
+   "company": "AutoNation",
+   "url": "https://aiapply.co/jobs/CBEJ2VLrY6A4SNv?l=2250f&utm_source=github&utm_medium=readme&utm_content=CBEJ2VLrY6A4SNv&utm_job_tier=1&utm_campaign=remote-data-analyst-jobs",
    "remote": "Fully remote",
-   "states": [
-    "MO",
-    "FL"
-   ],
-   "salary_min": 56200.0,
-   "salary_max": 101000.0,
-   "salary_period": "year",
-   "experience": "Mid",
+   "states": [],
+   "salary_min": null,
+   "salary_max": null,
+   "salary_period": null,
+   "experience": "Senior",
    "job_type": "Full-time",
    "categories": [
     "Data & Analytics"
    ],
    "skills": [
-    "Data analysis",
-    "Data mining",
-    "Data verification",
-    "Data visualization",
-    "Healthcare analytics",
-    "Large database management",
-    "Python",
-    "Quantitative analysis",
-    "Root cause analysis",
-    "SQL"
+    "AWS Aurora",
+    "Azure SQL",
+    "Delphix",
+    "DynamoDB",
+    "MySQL",
+    "PostgreSQL",
+    "PowerShell",
+    "RDS",
+    "Snowflake",
+    "SQL Server"
+   ],
+   "posted": "2026-12-30T00:00:00Z"
+  },
+  {
+   "id": "ECp1hSQKhbTAsUM",
+   "title": "Business Analyst II",
+   "company": "Mass General Brigham",
+   "url": "https://aiapply.co/jobs/ECp1hSQKhbTAsUM?l=2250f&utm_source=github&utm_medium=readme&utm_content=ECp1hSQKhbTAsUM&utm_job_tier=1&utm_campaign=remote-data-analyst-jobs",
+   "remote": "Fully remote",
+   "states": [],
+   "salary_min": 75275.2,
+   "salary_max": 109553.6,
+   "salary_period": "year",
+   "experience": "Mid",
+   "job_type": "Full-time",
+   "categories": [
+    "Technology"
+   ],
+   "skills": [
+    "analytical",
+    "problem-solving",
+    "QNXT configuration",
+    "software development",
+    "software support",
+    "system analysis",
+    "system maintenance",
+    "technical solutions",
+    "testing and validation",
+    "training support"
    ],
    "posted": "2026-12-30T00:00:00Z"
   },
@@ -576,7 +1615,7 @@
    "id": "HIwwNIv98UK2cy5",
    "title": "Data Specialist, NVPPA",
    "company": "International Rescue Committee",
-   "url": "https://aiapply.co/jobs/HIwwNIv98UK2cy5?l=2250f&utm_source=github&utm_medium=readme&utm_content=HIwwNIv98UK2cy5&utm_job_tier=4&utm_campaign=remote-data-analyst-jobs",
+   "url": "https://aiapply.co/jobs/HIwwNIv98UK2cy5?l=2250f&utm_source=github&utm_medium=readme&utm_content=HIwwNIv98UK2cy5&utm_job_tier=1&utm_campaign=remote-data-analyst-jobs",
    "remote": "Fully remote",
    "states": [],
    "salary_min": 47840.0,
@@ -602,48 +1641,19 @@
    "posted": "2026-12-30T00:00:00Z"
   },
   {
-   "id": "MYShO911NQXPdh5",
-   "title": "Analyst, Business (ROPS)",
-   "company": "DaVita Kidney Care",
-   "url": "https://aiapply.co/jobs/MYShO911NQXPdh5?l=2250f&utm_source=github&utm_medium=readme&utm_content=MYShO911NQXPdh5&utm_job_tier=1&utm_campaign=remote-data-analyst-jobs",
+   "id": "HawRLyv98UK2cy5",
+   "title": "Credit Strategy Analyst III",
+   "company": "BMO",
+   "url": "https://aiapply.co/jobs/HawRLyv98UK2cy5?l=75b3f&utm_source=github&utm_medium=readme&utm_content=HawRLyv98UK2cy5&utm_job_tier=1&utm_campaign=remote-data-analyst-jobs",
    "remote": "Fully remote",
    "states": [
-    "CT",
-    "ND",
-    "TN",
-    "MO",
     "IL",
     "TX",
-    "CO",
-    "MD",
-    "NE",
-    "MS",
-    "AL",
-    "FL",
-    "MN",
-    "KS",
-    "AR",
-    "WV",
     "AZ",
-    "SD",
-    "DE",
-    "UT",
-    "NH",
-    "OR",
-    "MT",
-    "NC",
-    "NM",
-    "OK",
-    "LA",
-    "NJ",
-    "PA",
-    "WI",
-    "GA",
-    "RI",
-    "KY"
+    "CA"
    ],
-   "salary_min": 57784.0,
-   "salary_max": 85000.0,
+   "salary_min": 75000.0,
+   "salary_max": 160000.0,
    "salary_period": "year",
    "experience": "Mid",
    "job_type": "Full-time",
@@ -651,16 +1661,16 @@
     "Data & Analytics"
    ],
    "skills": [
-    "Business analysis",
+    "Business Intelligence",
     "Data analysis",
-    "Data visualization",
-    "Healthcare revenue cycle",
-    "Microsoft Excel",
-    "Reimbursement analysis",
-    "Root cause analysis",
+    "Data Mining",
+    "Data storytelling",
+    "Data Visualization",
+    "Power BI",
+    "Python",
+    "Report Creation",
     "SQL",
-    "Tableau",
-    "Trend analysis"
+    "Statistical Software"
    ],
    "posted": "2026-12-30T00:00:00Z"
   },
@@ -696,6 +1706,50 @@
    "posted": "2026-12-30T00:00:00Z"
   },
   {
+   "id": "OHwtv04nDoiWVSY",
+   "title": "Senior Manager, Data Engineering",
+   "company": "Fuze Health",
+   "url": "https://aiapply.co/jobs/OHwtv04nDoiWVSY?l=6dc48&utm_source=github&utm_medium=readme&utm_content=OHwtv04nDoiWVSY&utm_job_tier=4&utm_campaign=remote-data-analyst-jobs",
+   "remote": "Fully remote",
+   "states": [
+    "NV",
+    "SC",
+    "TN",
+    "MO",
+    "TX",
+    "CO",
+    "MD",
+    "FL",
+    "KS",
+    "AR",
+    "AZ",
+    "OR",
+    "NC",
+    "PA"
+   ],
+   "salary_min": 164560.0,
+   "salary_max": 205700.0,
+   "salary_period": "year",
+   "experience": "Manager",
+   "job_type": "Full-time",
+   "categories": [
+    "Data & Analytics"
+   ],
+   "skills": [
+    "AWS",
+    "Cloud Data Platforms",
+    "Data Engineering",
+    "Data Modeling",
+    "Data Pipeline Orchestration",
+    "Data Platform Architecture",
+    "ELT",
+    "Python",
+    "SQL",
+    "Team Leadership"
+   ],
+   "posted": "2026-12-30T00:00:00Z"
+  },
+  {
    "id": "PrBDaV3dcbfOhCu",
    "title": "Workday Reporting & Analytics Developer - Remote",
    "company": "Salinas Valley Health",
@@ -721,6 +1775,41 @@
     "Workday Matrix Reports",
     "Workday Reporting",
     "Workday Trending Reports"
+   ],
+   "posted": "2026-12-30T00:00:00Z"
+  },
+  {
+   "id": "Qx7vci9ALzIqX3l",
+   "title": "Senior Data Engineer",
+   "company": "Fuze Health",
+   "url": "https://aiapply.co/jobs/Qx7vci9ALzIqX3l?l=2250f&utm_source=github&utm_medium=readme&utm_content=Qx7vci9ALzIqX3l&utm_job_tier=1&utm_campaign=remote-data-analyst-jobs",
+   "remote": "Fully remote",
+   "states": [
+    "CO",
+    "FL",
+    "MN",
+    "AZ",
+    "TX"
+   ],
+   "salary_min": 140000.0,
+   "salary_max": 175000.0,
+   "salary_period": "year",
+   "experience": "Senior",
+   "job_type": "Full-time",
+   "categories": [
+    "Data & Analytics"
+   ],
+   "skills": [
+    "Cloud Computing",
+    "Data Engineering",
+    "Data Integration",
+    "Data Observability",
+    "Data Pipelines",
+    "Data Transformation",
+    "ETL/ELT",
+    "Infrastructure as Code",
+    "Python",
+    "SQL"
    ],
    "posted": "2026-12-30T00:00:00Z"
   },
@@ -754,33 +1843,36 @@
    "posted": "2026-12-30T00:00:00Z"
   },
   {
-   "id": "S7epLvabf0EVMZP",
-   "title": "Business Analyst III",
-   "company": "Centene Corporation",
-   "url": "https://aiapply.co/jobs/S7epLvabf0EVMZP?l=2250f&utm_source=github&utm_medium=readme&utm_content=S7epLvabf0EVMZP&utm_job_tier=3&utm_campaign=remote-data-analyst-jobs",
+   "id": "U6stfyOp0D9tNk4",
+   "title": "Lead Oracle Product Information Management (PIM) Business Analyst",
+   "company": "Taylor Corporation",
+   "url": "https://aiapply.co/jobs/U6stfyOp0D9tNk4?l=1b77c&utm_source=github&utm_medium=readme&utm_content=U6stfyOp0D9tNk4&utm_job_tier=4&utm_campaign=remote-data-analyst-jobs",
    "remote": "Fully remote",
    "states": [
-    "MO"
+    "TX",
+    "OH",
+    "MN",
+    "GA"
    ],
-   "salary_min": 70100.0,
-   "salary_max": 126200.0,
+   "salary_min": 100000.0,
+   "salary_max": 130000.0,
    "salary_period": "year",
-   "experience": "Mid",
+   "experience": "Senior",
    "job_type": "Full-time",
    "categories": [
-    "Data & Analytics"
+    "Technology"
    ],
    "skills": [
-    "Business analysis",
-    "Business process analysis",
-    "Claims analysis",
-    "Data analysis",
-    "Healthcare industry knowledge",
-    "Process improvement",
-    "Project management",
-    "Requirements gathering",
-    "SQL",
-    "User acceptance testing"
+    "Business Analysis",
+    "Data Governance",
+    "Data Migration",
+    "Data Modeling",
+    "Data Quality Management",
+    "Oracle Inventory",
+    "Oracle PIM",
+    "Oracle PIM Configuration",
+    "Solution Design",
+    "Systems Integration"
    ],
    "posted": "2026-12-30T00:00:00Z"
   },
@@ -872,14 +1964,17 @@
    "posted": "2026-12-30T00:00:00Z"
   },
   {
-   "id": "fSJ4486aTSO7Zzj",
-   "title": "Senior Data Engineer",
-   "company": "Jobgether",
-   "url": "https://aiapply.co/jobs/fSJ4486aTSO7Zzj?l=2250f&utm_source=github&utm_medium=readme&utm_content=fSJ4486aTSO7Zzj&utm_job_tier=3&utm_campaign=remote-data-analyst-jobs",
+   "id": "dfpfQPUdJQVyuvj",
+   "title": "Senior Data Engineer, Operational Excellence - EDA Infrastructure",
+   "company": "NVIDIA",
+   "url": "https://aiapply.co/jobs/dfpfQPUdJQVyuvj?l=2250f&utm_source=github&utm_medium=readme&utm_content=dfpfQPUdJQVyuvj&utm_job_tier=1&utm_campaign=remote-data-analyst-jobs",
    "remote": "Fully remote",
-   "states": [],
-   "salary_min": 150000.0,
-   "salary_max": 175000.0,
+   "states": [
+    "TX",
+    "CA"
+   ],
+   "salary_min": 157500.0,
+   "salary_max": 364000.0,
    "salary_period": "year",
    "experience": "Senior",
    "job_type": "Full-time",
@@ -887,134 +1982,129 @@
     "Technology"
    ],
    "skills": [
-    "API Documentation",
+    "Dashboarding",
     "Data Engineering",
-    "Data Integration",
-    "Data Migration",
-    "Data Reconciliation",
-    "Enterprise Data Architecture",
-    "ETL",
-    "Salesforce Architecture",
-    "Salesforce Data Modeling",
-    "Schema Mapping"
+    "Data Pipelines",
+    "Incident Command",
+    "Incident Management",
+    "Incident Trend Analysis",
+    "Operational Excellence",
+    "PagerDuty",
+    "Python",
+    "SQL"
    ],
    "posted": "2026-12-30T00:00:00Z"
   },
   {
-   "id": "j3NsONAWIFAl3OE",
-   "title": "Senior Data & BI Analyst",
-   "company": "Jobgether",
-   "url": "https://aiapply.co/jobs/j3NsONAWIFAl3OE?l=2250f&utm_source=github&utm_medium=readme&utm_content=j3NsONAWIFAl3OE&utm_job_tier=3&utm_campaign=remote-data-analyst-jobs",
+   "id": "fS8FdX6aTSO7Zzj",
+   "title": "Manager, Operations Analytics & Workforce Strategy",
+   "company": "Fuze Health",
+   "url": "https://aiapply.co/jobs/fS8FdX6aTSO7Zzj?l=2250f&utm_source=github&utm_medium=readme&utm_content=fS8FdX6aTSO7Zzj&utm_job_tier=1&utm_campaign=remote-data-analyst-jobs",
    "remote": "Fully remote",
-   "states": [],
-   "salary_min": 140000.0,
-   "salary_max": 150000.0,
+   "states": [
+    "MI",
+    "CT",
+    "TN",
+    "MO",
+    "IL",
+    "TX",
+    "MD",
+    "CO",
+    "AL",
+    "FL",
+    "MN",
+    "KS",
+    "AR",
+    "WV",
+    "AZ",
+    "NH",
+    "OR",
+    "NC",
+    "NM",
+    "OK",
+    "PA",
+    "WI",
+    "GA",
+    "RI",
+    "KY"
+   ],
+   "salary_min": 102400.0,
+   "salary_max": 128000.0,
    "salary_period": "year",
-   "experience": "Senior",
+   "experience": "Manager",
    "job_type": "Full-time",
    "categories": [
-    "Data & Analytics"
+    "Management & Leadership"
    ],
    "skills": [
-    "BigQuery",
-    "Business Intelligence",
-    "Dashboard Development",
-    "Data Analysis",
-    "Data Modeling",
-    "Looker",
-    "Power BI",
-    "SQL",
-    "Tableau",
-    "ThoughtSpot"
+    "Change management",
+    "Operations management",
+    "Process optimization",
+    "Project management",
+    "Requirements gathering",
+    "Salesforce administration",
+    "Salesforce Health Cloud",
+    "Salesforce Service Cloud",
+    "Team leadership",
+    "Workflow automation"
    ],
    "posted": "2026-12-30T00:00:00Z"
   },
   {
-   "id": "kCV0GLEpNbmd5Yl",
-   "title": "Director, Clinical & Product Analytics",
-   "company": "Jobgether",
-   "url": "https://aiapply.co/jobs/kCV0GLEpNbmd5Yl?l=2250f&utm_source=github&utm_medium=readme&utm_content=kCV0GLEpNbmd5Yl&utm_job_tier=4&utm_campaign=remote-data-analyst-jobs",
+   "id": "j32hMfAWIFAl3OE",
+   "title": "Business Planning Analyst, Sustain Analytics",
+   "company": "Mass General Brigham",
+   "url": "https://aiapply.co/jobs/j32hMfAWIFAl3OE?l=2250f&utm_source=github&utm_medium=readme&utm_content=j32hMfAWIFAl3OE&utm_job_tier=1&utm_campaign=remote-data-analyst-jobs",
    "remote": "Fully remote",
    "states": [],
-   "salary_min": null,
-   "salary_max": null,
-   "salary_period": null,
-   "experience": "Director",
+   "salary_min": 63648.0,
+   "salary_max": 92570.4,
+   "salary_period": "year",
+   "experience": "Junior",
    "job_type": "Full-time",
    "categories": [
-    "Data & Analytics"
+    "Healthcare"
    ],
    "skills": [
-    "Analytics strategy",
-    "Clinical quality analytics",
-    "Data governance",
-    "Data visualization",
-    "Healthcare analytics",
-    "People management",
-    "Product analytics",
-    "SQL",
-    "Statistical modeling",
+    "Budgeting",
+    "Data analytics",
+    "Data integrity",
+    "Data manipulation",
+    "Data querying",
+    "Financial analysis",
+    "Financial systems",
+    "Microsoft Excel",
+    "Power BI",
     "Tableau"
    ],
    "posted": "2026-12-30T00:00:00Z"
   },
   {
-   "id": "oGUaaqznRNODwmB",
-   "title": "Aviation Safety Data Analyst",
-   "company": "Jobgether",
-   "url": "https://aiapply.co/jobs/oGUaaqznRNODwmB?l=2250f&utm_source=github&utm_medium=readme&utm_content=oGUaaqznRNODwmB&utm_job_tier=3&utm_campaign=remote-data-analyst-jobs",
+   "id": "vo83gH57zEn2YHq",
+   "title": "Manager of IT Engineering (Global Retail Distribution, Automation and Analytics)",
+   "company": "The TJX Companies, Inc.",
+   "url": "https://aiapply.co/jobs/vo83gH57zEn2YHq?l=2250f&utm_source=github&utm_medium=readme&utm_content=vo83gH57zEn2YHq&utm_job_tier=4&utm_campaign=remote-data-analyst-jobs",
    "remote": "Fully remote",
    "states": [],
-   "salary_min": 56600.0,
-   "salary_max": 94400.0,
-   "salary_period": "year",
-   "experience": "Senior",
-   "job_type": "Full-time",
-   "categories": [
-    "Security & Safety"
-   ],
-   "skills": [
-    "Aviation Safety",
-    "Customer Account Management",
-    "Customer Support",
-    "FAA Regulations",
-    "Microsoft Office",
-    "Problem Solving",
-    "Safety Data Analysis",
-    "Safety Management Systems (SMS)",
-    "Software Development Lifecycle",
-    "Technical Writing"
-   ],
-   "posted": "2026-12-30T00:00:00Z"
-  },
-  {
-   "id": "voqHiI57zEn2YHq",
-   "title": "Manager, Datamining Exploratory Intelligence",
-   "company": "Jobgether",
-   "url": "https://aiapply.co/jobs/voqHiI57zEn2YHq?l=2250f&utm_source=github&utm_medium=readme&utm_content=voqHiI57zEn2YHq&utm_job_tier=3&utm_campaign=remote-data-analyst-jobs",
-   "remote": "Fully remote",
-   "states": [
-    "PA"
-   ],
-   "salary_min": 75100.0,
-   "salary_max": 123400.0,
+   "salary_min": 158200.0,
+   "salary_max": 205700.0,
    "salary_period": "year",
    "experience": "Manager",
    "job_type": "Full-time",
    "categories": [
-    "Data & Analytics"
+    "Technology"
    ],
    "skills": [
-    "Claims auditing",
-    "Claims review",
-    "Data mining",
-    "Exploratory data analysis",
-    "Healthcare claims adjudication",
-    "Healthcare claims analysis",
-    "Medicaid",
-    "Medical coding",
-    "Medicare",
-    "Payment integrity"
+    "Automated Testing",
+    "Cloud Computing",
+    "Continuous Integration and Continuous Delivery",
+    "Cybersecurity",
+    "DevSecOps",
+    "Enterprise Application Integration",
+    "Full-Stack Development",
+    "People Management",
+    "Software Engineering",
+    "Solution Architecture"
    ],
    "posted": "2026-12-30T00:00:00Z"
   },
@@ -1082,7 +2172,7 @@
    "id": "tAkMvPgovkKdfj3",
    "title": "Data Scientist",
    "company": "Cohere Health",
-   "url": "https://aiapply.co/jobs/tAkMvPgovkKdfj3?l=2250f&utm_source=github&utm_medium=readme&utm_content=tAkMvPgovkKdfj3&utm_job_tier=2&utm_campaign=remote-data-analyst-jobs",
+   "url": "https://aiapply.co/jobs/tAkMvPgovkKdfj3?l=2250f&utm_source=github&utm_medium=readme&utm_content=tAkMvPgovkKdfj3&utm_job_tier=3&utm_campaign=remote-data-analyst-jobs",
    "remote": "Fully remote",
    "states": [],
    "salary_min": 115000.0,
@@ -1224,39 +2314,10 @@
    "posted": "2026-12-29T21:30:23Z"
   },
   {
-   "id": "fSJA9j6aTSO7Zzj",
-   "title": "Principal, AI and Data Enablement",
-   "company": "WelbeHealth",
-   "url": "https://aiapply.co/jobs/fSJA9j6aTSO7Zzj?l=2250f&utm_source=github&utm_medium=readme&utm_content=fSJA9j6aTSO7Zzj&utm_job_tier=1&utm_campaign=remote-data-analyst-jobs",
-   "remote": "Fully remote",
-   "states": [],
-   "salary_min": 145399.15,
-   "salary_max": 191926.88,
-   "salary_period": "year",
-   "experience": "Senior",
-   "job_type": "Full-time",
-   "categories": [
-    "Data & Analytics"
-   ],
-   "skills": [
-    "Analytics engineering",
-    "Data architecture",
-    "Data governance",
-    "Databricks",
-    "LLM prompt design",
-    "Python",
-    "Semantic modeling",
-    "SQL",
-    "Unity Catalog",
-    "YAML"
-   ],
-   "posted": "2026-12-29T21:00:02Z"
-  },
-  {
    "id": "zZOrWG76wJ1N7Bj",
    "title": "AI-First Statistician, Predictive Analytics (Contract)",
    "company": "MarketFully",
-   "url": "https://aiapply.co/jobs/zZOrWG76wJ1N7Bj?l=2250f&utm_source=github&utm_medium=readme&utm_content=zZOrWG76wJ1N7Bj&utm_job_tier=2&utm_campaign=remote-data-analyst-jobs",
+   "url": "https://aiapply.co/jobs/zZOrWG76wJ1N7Bj?l=2250f&utm_source=github&utm_medium=readme&utm_content=zZOrWG76wJ1N7Bj&utm_job_tier=4&utm_campaign=remote-data-analyst-jobs",
    "remote": "Fully remote",
    "states": [
     "SC"
@@ -1313,57 +2374,6 @@
    "posted": "2026-12-29T19:19:14Z"
   },
   {
-   "id": "8DW2wGnU0Ty6BH4",
-   "title": "Director, Data",
-   "company": "Tia",
-   "url": "https://aiapply.co/jobs/8DW2wGnU0Ty6BH4?l=2250f&utm_source=github&utm_medium=readme&utm_content=8DW2wGnU0Ty6BH4&utm_job_tier=1&utm_campaign=remote-data-analyst-jobs",
-   "remote": "Fully remote",
-   "states": [
-    "AZ",
-    "CA",
-    "CO",
-    "CT",
-    "DE",
-    "FL",
-    "GA",
-    "IL",
-    "KS",
-    "LA",
-    "MI",
-    "MO",
-    "MT",
-    "NV",
-    "NJ",
-    "PA",
-    "TN",
-    "TX",
-    "VA",
-    "WA",
-    "WI"
-   ],
-   "salary_min": 172647.0,
-   "salary_max": 223800.0,
-   "salary_period": "year",
-   "experience": "Director",
-   "job_type": "Full-time",
-   "categories": [
-    "Data & Analytics"
-   ],
-   "skills": [
-    "Cloud data warehouses",
-    "Data engineering",
-    "Data governance",
-    "Data modeling",
-    "Data platform architecture",
-    "Data quality",
-    "Data strategy",
-    "Data transformation",
-    "SQL",
-    "Workflow orchestration"
-   ],
-   "posted": "2026-12-29T19:01:24Z"
-  },
-  {
    "id": "IVdPUhoptMhoKUB",
    "title": "Google Analytics Subject Matter Expert",
    "company": "Accenture Federal Services",
@@ -1409,33 +2419,33 @@
    "posted": "2026-12-29T18:09:19Z"
   },
   {
-   "id": "aRuJoIu9DPjIi2g",
-   "title": "Data Engineer, Python",
-   "company": "Primeforge",
-   "url": "https://aiapply.co/jobs/aRuJoIu9DPjIi2g?l=2250f&utm_source=github&utm_medium=readme&utm_content=aRuJoIu9DPjIi2g&utm_job_tier=1&utm_campaign=remote-data-analyst-jobs",
+   "id": "UXtIQWOp0D9tNk4",
+   "title": "Product Lead, Predictive Platform",
+   "company": "6sense",
+   "url": "https://aiapply.co/jobs/UXtIQWOp0D9tNk4?l=2250f&utm_source=github&utm_medium=readme&utm_content=UXtIQWOp0D9tNk4&utm_job_tier=1&utm_campaign=remote-data-analyst-jobs",
    "remote": "Fully remote",
    "states": [],
-   "salary_min": null,
-   "salary_max": null,
-   "salary_period": null,
-   "experience": "Mid",
+   "salary_min": 188997.5,
+   "salary_max": 255863.0,
+   "salary_period": "year",
+   "experience": "Senior",
    "job_type": "Full-time",
    "categories": [
-    "Software"
+    "Data & Analytics"
    ],
    "skills": [
-    "APIs",
-    "Cloud platforms (AWS/GCP/Azure)",
-    "Data integration",
-    "Data modeling",
-    "Data quality",
-    "Data visualization",
-    "ETL pipelines",
-    "Python",
-    "REST APIs",
-    "SQL"
+    "AI",
+    "B2B data",
+    "communication",
+    "data analysis",
+    "data science",
+    "leadership",
+    "machine learning",
+    "ML (Machine Learning)",
+    "predictive modeling",
+    "product management"
    ],
-   "posted": "2026-12-29T15:53:30Z"
+   "posted": "2026-12-29T17:31:10Z"
   },
   {
    "id": "oGUw0BznRNODwmB",
@@ -1498,7 +2508,7 @@
    "id": "5zrmvXSbcJW06oy",
    "title": "Reporting Analyst",
    "company": "Magpie Health Analytics",
-   "url": "https://aiapply.co/jobs/5zrmvXSbcJW06oy?l=2250f&utm_source=github&utm_medium=readme&utm_content=5zrmvXSbcJW06oy&utm_job_tier=1&utm_campaign=remote-data-analyst-jobs",
+   "url": "https://aiapply.co/jobs/5zrmvXSbcJW06oy?l=2250f&utm_source=github&utm_medium=readme&utm_content=5zrmvXSbcJW06oy&utm_job_tier=4&utm_campaign=remote-data-analyst-jobs",
    "remote": "Fully remote",
    "states": [],
    "salary_min": null,
@@ -1609,7 +2619,7 @@
    "id": "8DW2q0nU0Ty6BH4",
    "title": "Sr. Manager, Enterprise Data",
    "company": "Talent Acquisition Team",
-   "url": "https://aiapply.co/jobs/8DW2q0nU0Ty6BH4?l=2250f&utm_source=github&utm_medium=readme&utm_content=8DW2q0nU0Ty6BH4&utm_job_tier=1&utm_campaign=remote-data-analyst-jobs",
+   "url": "https://aiapply.co/jobs/8DW2q0nU0Ty6BH4?l=2250f&utm_source=github&utm_medium=readme&utm_content=8DW2q0nU0Ty6BH4&utm_job_tier=4&utm_campaign=remote-data-analyst-jobs",
    "remote": "Fully remote",
    "states": [],
    "salary_min": null,
@@ -1633,35 +2643,6 @@
     "Team leadership"
    ],
    "posted": "2026-12-29T05:00:00Z"
-  },
-  {
-   "id": "3JBMKS8NbQpMk7J",
-   "title": "Snowflake Architect",
-   "company": "Bright Vision Technologies",
-   "url": "https://aiapply.co/jobs/3JBMKS8NbQpMk7J?l=2250f&utm_source=github&utm_medium=readme&utm_content=3JBMKS8NbQpMk7J&utm_job_tier=3&utm_campaign=remote-data-analyst-jobs",
-   "remote": "Fully remote",
-   "states": [],
-   "salary_min": 115000.0,
-   "salary_max": 165000.0,
-   "salary_period": "year",
-   "experience": "Senior",
-   "job_type": "Full-time",
-   "categories": [
-    "Data & Analytics"
-   ],
-   "skills": [
-    "Advanced SQL",
-    "Cloud data warehousing",
-    "Data integration",
-    "Data modeling",
-    "Data validation",
-    "ETL/ELT",
-    "Snowflake",
-    "Snowflake Streams and Tasks",
-    "Snowpark",
-    "Snowpipe"
-   ],
-   "posted": "2026-12-29T00:00:00Z"
   },
   {
    "id": "4vbjJaXAibel2N5",
@@ -1691,35 +2672,6 @@
     "Requirements gathering",
     "SQL/query development",
     "Systems integration"
-   ],
-   "posted": "2026-12-29T00:00:00Z"
-  },
-  {
-   "id": "6aDPw2H5JZ6Vhn3",
-   "title": "Marketing Science Lead",
-   "company": "Improvado",
-   "url": "https://aiapply.co/jobs/6aDPw2H5JZ6Vhn3?l=2250f&utm_source=github&utm_medium=readme&utm_content=6aDPw2H5JZ6Vhn3&utm_job_tier=1&utm_campaign=remote-data-analyst-jobs",
-   "remote": "Fully remote",
-   "states": [],
-   "salary_min": null,
-   "salary_max": null,
-   "salary_period": null,
-   "experience": "Senior",
-   "job_type": "Full-time",
-   "categories": [
-    "Data & Analytics"
-   ],
-   "skills": [
-    "Causal inference",
-    "Data validation",
-    "Experiment analysis",
-    "Experiment design",
-    "Marketing measurement",
-    "Marketing mix modeling",
-    "NumPyro",
-    "PyMC",
-    "Python",
-    "Statistical modeling"
    ],
    "posted": "2026-12-29T00:00:00Z"
   },
@@ -1815,6 +2767,37 @@
    "posted": "2026-12-29T00:00:00Z"
   },
   {
+   "id": "9cpoIDNjJ4ct8XA",
+   "title": "Marketing Science Lead",
+   "company": "Improvado",
+   "url": "https://aiapply.co/jobs/9cpoIDNjJ4ct8XA?l=491db&utm_source=github&utm_medium=readme&utm_content=9cpoIDNjJ4ct8XA&utm_job_tier=4&utm_campaign=remote-data-analyst-jobs",
+   "remote": "Fully remote",
+   "states": [
+    "GA"
+   ],
+   "salary_min": null,
+   "salary_max": null,
+   "salary_period": null,
+   "experience": "Senior",
+   "job_type": "Full-time",
+   "categories": [
+    "Data & Analytics"
+   ],
+   "skills": [
+    "Budget Scenario Modeling",
+    "Causal Experiment Design",
+    "Data Analysis",
+    "Marketing Measurement",
+    "Marketing Mix Modeling (MMM)",
+    "Model Validation",
+    "NumPyro",
+    "PyMC",
+    "Python",
+    "Statistical Analysis"
+   ],
+   "posted": "2026-12-29T00:00:00Z"
+  },
+  {
    "id": "9xXKisNjJ4ct8XA",
    "title": "Business Analyst IV - Must have GuidingCare",
    "company": "CareSource",
@@ -1875,39 +2858,10 @@
    "posted": "2026-12-29T00:00:00Z"
   },
   {
-   "id": "A8Chdqyy13eONSw",
-   "title": "Senior Data Acquisition Engineer — Web Scraping & Automation",
-   "company": "Wisepath Group",
-   "url": "https://aiapply.co/jobs/A8Chdqyy13eONSw?l=2250f&utm_source=github&utm_medium=readme&utm_content=A8Chdqyy13eONSw&utm_job_tier=1&utm_campaign=remote-data-analyst-jobs",
-   "remote": "Fully remote",
-   "states": [],
-   "salary_min": 125000.0,
-   "salary_max": 145000.0,
-   "salary_period": "year",
-   "experience": "Senior",
-   "job_type": "Full-time",
-   "categories": [
-    "Data & Analytics"
-   ],
-   "skills": [
-    "Browser automation",
-    "Data extraction",
-    "Data integration",
-    "Data normalization",
-    "Data sourcing",
-    "Data validation",
-    "Document processing",
-    "Python",
-    "SQL",
-    "Web scraping"
-   ],
-   "posted": "2026-12-29T00:00:00Z"
-  },
-  {
    "id": "CW1IfkLrY6A4SNv",
    "title": "Lead Development Analyst",
    "company": "Apryse",
-   "url": "https://aiapply.co/jobs/CW1IfkLrY6A4SNv?l=2250f&utm_source=github&utm_medium=readme&utm_content=CW1IfkLrY6A4SNv&utm_job_tier=4&utm_campaign=remote-data-analyst-jobs",
+   "url": "https://aiapply.co/jobs/CW1IfkLrY6A4SNv?l=2250f&utm_source=github&utm_medium=readme&utm_content=CW1IfkLrY6A4SNv&utm_job_tier=2&utm_campaign=remote-data-analyst-jobs",
    "remote": "Fully remote",
    "states": [
     "TX",
@@ -1949,39 +2903,10 @@
    "posted": "2026-12-29T00:00:00Z"
   },
   {
-   "id": "ELGUcgQKhbTAsUM",
-   "title": "ETL Developer",
-   "company": "Bright Vision Technologies",
-   "url": "https://aiapply.co/jobs/ELGUcgQKhbTAsUM?l=2250f&utm_source=github&utm_medium=readme&utm_content=ELGUcgQKhbTAsUM&utm_job_tier=3&utm_campaign=remote-data-analyst-jobs",
-   "remote": "Fully remote",
-   "states": [],
-   "salary_min": 115000.0,
-   "salary_max": 165000.0,
-   "salary_period": "year",
-   "experience": "Mid",
-   "job_type": "Full-time",
-   "categories": [
-    "Data & Analytics"
-   ],
-   "skills": [
-    "Access Control",
-    "Data Engineering",
-    "Data Integration",
-    "Data Modeling",
-    "Data Quality",
-    "Data Security",
-    "Data Validation",
-    "ETL/ELT",
-    "Production Support",
-    "SQL"
-   ],
-   "posted": "2026-12-29T00:00:00Z"
-  },
-  {
    "id": "FwQ1cFsW4tE9fDr",
    "title": "Data Engineer, Analytics",
    "company": "Meta",
-   "url": "https://aiapply.co/jobs/FwQ1cFsW4tE9fDr?l=2250f&utm_source=github&utm_medium=readme&utm_content=FwQ1cFsW4tE9fDr&utm_job_tier=3&utm_campaign=remote-data-analyst-jobs",
+   "url": "https://aiapply.co/jobs/FwQ1cFsW4tE9fDr?l=2250f&utm_source=github&utm_medium=readme&utm_content=FwQ1cFsW4tE9fDr&utm_job_tier=2&utm_campaign=remote-data-analyst-jobs",
    "remote": "Fully remote",
    "states": [],
    "salary_min": 241178.0,
@@ -2069,64 +2994,6 @@
    "posted": "2026-12-29T00:00:00Z"
   },
   {
-   "id": "NBMXTwCmerfySwi",
-   "title": "Apache Spark Developer",
-   "company": "Bright Vision Technologies",
-   "url": "https://aiapply.co/jobs/NBMXTwCmerfySwi?l=2250f&utm_source=github&utm_medium=readme&utm_content=NBMXTwCmerfySwi&utm_job_tier=3&utm_campaign=remote-data-analyst-jobs",
-   "remote": "Fully remote",
-   "states": [],
-   "salary_min": 115000.0,
-   "salary_max": 165000.0,
-   "salary_period": "year",
-   "experience": "Mid",
-   "job_type": "Full-time",
-   "categories": [
-    "Data & Analytics"
-   ],
-   "skills": [
-    "Apache Spark",
-    "Batch and Streaming Pipelines",
-    "Data Engineering",
-    "Data Partitioning",
-    "Distributed Processing",
-    "Performance Tuning",
-    "PySpark",
-    "Scala",
-    "Spark SQL",
-    "SQL"
-   ],
-   "posted": "2026-12-29T00:00:00Z"
-  },
-  {
-   "id": "NBMaumCmerfySwi",
-   "title": "Senior Managing Director, Risk Advisory, Forensics Data & Analytics",
-   "company": "Ankura",
-   "url": "https://aiapply.co/jobs/NBMaumCmerfySwi?l=2250f&utm_source=github&utm_medium=readme&utm_content=NBMaumCmerfySwi&utm_job_tier=4&utm_campaign=remote-data-analyst-jobs",
-   "remote": "Fully remote",
-   "states": [],
-   "salary_min": null,
-   "salary_max": null,
-   "salary_period": null,
-   "experience": "Executive",
-   "job_type": "Full-time",
-   "categories": [
-    "Consulting"
-   ],
-   "skills": [
-    "Business development",
-    "Data analytics",
-    "Electronic discovery",
-    "Forensic accounting",
-    "Investigations",
-    "Legal technology",
-    "PL/SQL",
-    "Python",
-    "SQL",
-    "VBA"
-   ],
-   "posted": "2026-12-29T00:00:00Z"
-  },
-  {
    "id": "OHnCmk4nDoiWVSY",
    "title": "Data System Engineer III",
    "company": "Franciscan Alliance, Inc.",
@@ -2190,78 +3057,10 @@
    "posted": "2026-12-29T00:00:00Z"
   },
   {
-   "id": "PrCFvh3dcbfOhCu",
-   "title": "Business Technical Analyst",
-   "company": "Centene Corporation",
-   "url": "https://aiapply.co/jobs/PrCFvh3dcbfOhCu?l=8825e&utm_source=github&utm_medium=readme&utm_content=PrCFvh3dcbfOhCu&utm_job_tier=4&utm_campaign=remote-data-analyst-jobs",
-   "remote": "Fully remote",
-   "states": [
-    "VT",
-    "IN",
-    "MA",
-    "SC",
-    "MI",
-    "CT",
-    "ND",
-    "TN",
-    "MO",
-    "IL",
-    "IA",
-    "TX",
-    "VA",
-    "MD",
-    "NE",
-    "MS",
-    "OH",
-    "AL",
-    "FL",
-    "OK",
-    "MN",
-    "KS",
-    "AR",
-    "WV",
-    "SD",
-    "DE",
-    "DC",
-    "NH",
-    "ME",
-    "NC",
-    "LA",
-    "NJ",
-    "PA",
-    "WI",
-    "GA",
-    "NY",
-    "RI",
-    "KY"
-   ],
-   "salary_min": null,
-   "salary_max": null,
-   "salary_period": null,
-   "experience": "Mid",
-   "job_type": "Full-time",
-   "categories": [
-    "Data & Analytics"
-   ],
-   "skills": [
-    "Automation",
-    "Business Analysis",
-    "Data Analysis",
-    "Databricks",
-    "Healthcare Claims Data",
-    "Power BI",
-    "Python",
-    "SAS",
-    "SQL",
-    "Systems Analysis"
-   ],
-   "posted": "2026-12-29T00:00:00Z"
-  },
-  {
    "id": "PrCv0R3dcbfOhCu",
    "title": "National Operations Data Analyst",
    "company": "Best Friends Animal Society",
-   "url": "https://aiapply.co/jobs/PrCv0R3dcbfOhCu?l=2250f&utm_source=github&utm_medium=readme&utm_content=PrCv0R3dcbfOhCu&utm_job_tier=4&utm_campaign=remote-data-analyst-jobs",
+   "url": "https://aiapply.co/jobs/PrCv0R3dcbfOhCu?l=2250f&utm_source=github&utm_medium=readme&utm_content=PrCv0R3dcbfOhCu&utm_job_tier=1&utm_campaign=remote-data-analyst-jobs",
    "remote": "Fully remote",
    "states": [],
    "salary_min": 75000.0,
@@ -2312,35 +3111,6 @@
     "Snowflake",
     "SQL",
     "Statistical Analysis"
-   ],
-   "posted": "2026-12-29T00:00:00Z"
-  },
-  {
-   "id": "S7lFV0abf0EVMZP",
-   "title": "Data Engineer",
-   "company": "Bright Vision Technologies",
-   "url": "https://aiapply.co/jobs/S7lFV0abf0EVMZP?l=2250f&utm_source=github&utm_medium=readme&utm_content=S7lFV0abf0EVMZP&utm_job_tier=3&utm_campaign=remote-data-analyst-jobs",
-   "remote": "Fully remote",
-   "states": [],
-   "salary_min": 115000.0,
-   "salary_max": 165000.0,
-   "salary_period": "year",
-   "experience": "Mid",
-   "job_type": "Full-time",
-   "categories": [
-    "Data & Analytics"
-   ],
-   "skills": [
-    "Apache Spark",
-    "Cloud Data Platforms",
-    "Data Integration",
-    "Data Modeling",
-    "Data Orchestration",
-    "Data Quality",
-    "ETL/ELT",
-    "Python",
-    "Scala",
-    "SQL"
    ],
    "posted": "2026-12-29T00:00:00Z"
   },
@@ -2404,14 +3174,16 @@
    "posted": "2026-12-29T00:00:00Z"
   },
   {
-   "id": "V1f3uCG8MJrCtA9",
-   "title": "Lead Data Engineer",
-   "company": "Bright Vision Technologies",
-   "url": "https://aiapply.co/jobs/V1f3uCG8MJrCtA9?l=2250f&utm_source=github&utm_medium=readme&utm_content=V1f3uCG8MJrCtA9&utm_job_tier=3&utm_campaign=remote-data-analyst-jobs",
+   "id": "UfU4KNOp0D9tNk4",
+   "title": "Manager,  Analytics & Reporting",
+   "company": "CVS Health",
+   "url": "https://aiapply.co/jobs/UfU4KNOp0D9tNk4?l=dfb9e&utm_source=github&utm_medium=readme&utm_content=UfU4KNOp0D9tNk4&utm_job_tier=1&utm_campaign=remote-data-analyst-jobs",
    "remote": "Fully remote",
-   "states": [],
-   "salary_min": 115000.0,
-   "salary_max": 165000.0,
+   "states": [
+    "AZ"
+   ],
+   "salary_min": 60300.0,
+   "salary_max": 132600.0,
    "salary_period": "year",
    "experience": "Senior",
    "job_type": "Full-time",
@@ -2419,15 +3191,15 @@
     "Data & Analytics"
    ],
    "skills": [
-    "Apache Spark",
-    "Cloud data platforms",
-    "Data integration",
-    "Data modeling",
-    "Data orchestration",
-    "Data quality",
-    "ETL/ELT",
-    "Python",
-    "Scala",
+    "Business Intelligence",
+    "Cloud Analytics Platforms",
+    "Dashboard Development",
+    "Data Analysis",
+    "Data Management",
+    "Data Quality Assurance",
+    "Data Warehousing",
+    "Performance Optimization",
+    "Reporting",
     "SQL"
    ],
    "posted": "2026-12-29T00:00:00Z"
@@ -2616,35 +3388,6 @@
    "posted": "2026-12-29T00:00:00Z"
   },
   {
-   "id": "l4wNEUe14Z6kH9Y",
-   "title": "Senior BI and AI Solutions Engineer",
-   "company": "Ironside Group",
-   "url": "https://aiapply.co/jobs/l4wNEUe14Z6kH9Y?l=2250f&utm_source=github&utm_medium=readme&utm_content=l4wNEUe14Z6kH9Y&utm_job_tier=1&utm_campaign=remote-data-analyst-jobs",
-   "remote": "Fully remote",
-   "states": [],
-   "salary_min": null,
-   "salary_max": null,
-   "salary_period": null,
-   "experience": "Senior",
-   "job_type": "Full-time",
-   "categories": [
-    "Data & Analytics"
-   ],
-   "skills": [
-    "AI Agents",
-    "Analytics Architecture",
-    "BI Platform Migration",
-    "Business Intelligence",
-    "Client Consulting",
-    "Dashboard Development",
-    "Data Modeling",
-    "Generative AI",
-    "Process Automation",
-    "SQL"
-   ],
-   "posted": "2026-12-29T00:00:00Z"
-  },
-  {
    "id": "nKTku8boOMr37Rm",
    "title": "Project Business Analyst",
    "company": "FORTNA",
@@ -2670,35 +3413,6 @@
     "Project cost management",
     "Project finance",
     "Variance analysis"
-   ],
-   "posted": "2026-12-29T00:00:00Z"
-  },
-  {
-   "id": "oGlByOznRNODwmB",
-   "title": "Enterprise Data Analyst - Work from Home",
-   "company": "Health Care Service Corporation",
-   "url": "https://aiapply.co/jobs/oGlByOznRNODwmB?l=2250f&utm_source=github&utm_medium=readme&utm_content=oGlByOznRNODwmB&utm_job_tier=1&utm_campaign=remote-data-analyst-jobs",
-   "remote": "Fully remote",
-   "states": [],
-   "salary_min": 69800.0,
-   "salary_max": 125900.0,
-   "salary_period": "year",
-   "experience": "Mid",
-   "job_type": "Full-time",
-   "categories": [
-    "Data & Analytics"
-   ],
-   "skills": [
-    "AWS",
-    "Azure",
-    "Data analytics",
-    "Data integration",
-    "Database platforms",
-    "Databricks",
-    "Hadoop",
-    "Microsoft SQL Server",
-    "Oracle",
-    "Teradata"
    ],
    "posted": "2026-12-29T00:00:00Z"
   },
@@ -2759,35 +3473,6 @@
     "Regression analysis",
     "SQL",
     "Statistical modeling"
-   ],
-   "posted": "2026-12-29T00:00:00Z"
-  },
-  {
-   "id": "sP9p4zjKulp4kyJ",
-   "title": "Senior Manager, Pricing and Analytics",
-   "company": "Henry Schein",
-   "url": "https://aiapply.co/jobs/sP9p4zjKulp4kyJ?l=2250f&utm_source=github&utm_medium=readme&utm_content=sP9p4zjKulp4kyJ&utm_job_tier=1&utm_campaign=remote-data-analyst-jobs",
-   "remote": "Fully remote",
-   "states": [],
-   "salary_min": 113962.0,
-   "salary_max": 178067.0,
-   "salary_period": "year",
-   "experience": "Manager",
-   "job_type": "Full-time",
-   "categories": [
-    "Management & Leadership"
-   ],
-   "skills": [
-    "Analytics dashboards",
-    "Data analysis",
-    "Large dataset manipulation",
-    "Leadership",
-    "Margin management",
-    "Microsoft Access",
-    "Microsoft Excel",
-    "People management",
-    "Pricing strategy",
-    "SQL"
    ],
    "posted": "2026-12-29T00:00:00Z"
   },
@@ -2915,35 +3600,6 @@
     "Tableau"
    ],
    "posted": "2026-12-28T23:41:31Z"
-  },
-  {
-   "id": "OHbvNO4nDoiWVSY",
-   "title": "Data Engineer",
-   "company": "Swish Analytics",
-   "url": "https://aiapply.co/jobs/OHbvNO4nDoiWVSY?l=2250f&utm_source=github&utm_medium=readme&utm_content=OHbvNO4nDoiWVSY&utm_job_tier=4&utm_campaign=remote-data-analyst-jobs",
-   "remote": "Fully remote",
-   "states": [],
-   "salary_min": null,
-   "salary_max": null,
-   "salary_period": null,
-   "experience": "Mid",
-   "job_type": "Full-time",
-   "categories": [
-    "Software"
-   ],
-   "skills": [
-    "Asynchronous Programming",
-    "Data Modeling",
-    "Distributed Systems",
-    "Docker",
-    "Kafka",
-    "Kubernetes",
-    "Linux",
-    "Python",
-    "Real-Time Data Processing",
-    "SQL"
-   ],
-   "posted": "2026-12-28T22:19:18Z"
   },
   {
    "id": "4vbZbvXAibel2N5",
@@ -3238,10 +3894,39 @@
    "posted": "2026-12-28T16:54:55Z"
   },
   {
+   "id": "6aoJckH5JZ6Vhn3",
+   "title": "Senior Analytics Analyst, Revenue & Growth (US Healthcare).",
+   "company": "Abacus Insights",
+   "url": "https://aiapply.co/jobs/6aoJckH5JZ6Vhn3?l=2250f&utm_source=github&utm_medium=readme&utm_content=6aoJckH5JZ6Vhn3&utm_job_tier=1&utm_campaign=remote-data-analyst-jobs",
+   "remote": "Fully remote",
+   "states": [],
+   "salary_min": null,
+   "salary_max": null,
+   "salary_period": null,
+   "experience": "Senior",
+   "job_type": "Full-time",
+   "categories": [
+    "Data & Analytics"
+   ],
+   "skills": [
+    "AI tools",
+    "dashboard development",
+    "data analysis",
+    "data modeling",
+    "Excel",
+    "financial acumen",
+    "Healthcare data/analytics",
+    "Power BI",
+    "SQL",
+    "Tableau"
+   ],
+   "posted": "2026-12-28T12:45:34Z"
+  },
+  {
    "id": "0N5SmikW1HFPjOC",
    "title": "FP&A Principal Business Analyst - WA, CA, CO",
    "company": "Wilbur-Ellis",
-   "url": "https://aiapply.co/jobs/0N5SmikW1HFPjOC?l=2250f&utm_source=github&utm_medium=readme&utm_content=0N5SmikW1HFPjOC&utm_job_tier=4&utm_campaign=remote-data-analyst-jobs",
+   "url": "https://aiapply.co/jobs/0N5SmikW1HFPjOC?l=2250f&utm_source=github&utm_medium=readme&utm_content=0N5SmikW1HFPjOC&utm_job_tier=1&utm_campaign=remote-data-analyst-jobs",
    "remote": "Fully remote",
    "states": [
     "CO",
@@ -3360,64 +4045,6 @@
    "posted": "2026-12-28T00:00:00Z"
   },
   {
-   "id": "ECp1hSQKhbTAsUM",
-   "title": "Business Analyst II",
-   "company": "Mass General Brigham",
-   "url": "https://aiapply.co/jobs/ECp1hSQKhbTAsUM?l=2250f&utm_source=github&utm_medium=readme&utm_content=ECp1hSQKhbTAsUM&utm_job_tier=1&utm_campaign=remote-data-analyst-jobs",
-   "remote": "Fully remote",
-   "states": [],
-   "salary_min": 75275.2,
-   "salary_max": 109553.6,
-   "salary_period": "year",
-   "experience": "Mid",
-   "job_type": "Full-time",
-   "categories": [
-    "Technology"
-   ],
-   "skills": [
-    "analytical",
-    "problem-solving",
-    "QNXT configuration",
-    "software development",
-    "software support",
-    "system analysis",
-    "system maintenance",
-    "technical solutions",
-    "testing and validation",
-    "training support"
-   ],
-   "posted": "2026-12-28T00:00:00Z"
-  },
-  {
-   "id": "Gh6YAGZDN3RWQUM",
-   "title": "Data Quality and Integrity Lead",
-   "company": "Humana",
-   "url": "https://aiapply.co/jobs/Gh6YAGZDN3RWQUM?l=2250f&utm_source=github&utm_medium=readme&utm_content=Gh6YAGZDN3RWQUM&utm_job_tier=3&utm_campaign=remote-data-analyst-jobs",
-   "remote": "Fully remote",
-   "states": [],
-   "salary_min": 106900.0,
-   "salary_max": 147000.0,
-   "salary_period": "year",
-   "experience": "Senior",
-   "job_type": "Full-time",
-   "categories": [
-    "Data & Analytics"
-   ],
-   "skills": [
-    "Analytics",
-    "Business Intelligence",
-    "Corrective Action Tracking",
-    "Data Analysis",
-    "Data Governance",
-    "Data Quality Management",
-    "Data Visualization",
-    "Master Data Management",
-    "Operational Performance Management",
-    "Root Cause Analysis"
-   ],
-   "posted": "2026-12-28T00:00:00Z"
-  },
-  {
    "id": "Gh6mLvZDN3RWQUM",
    "title": "Analyst, Data Analytics",
    "company": "Cardinal Health",
@@ -3443,35 +4070,6 @@
     "Python",
     "SQL",
     "Tableau"
-   ],
-   "posted": "2026-12-28T00:00:00Z"
-  },
-  {
-   "id": "HIKCdOv98UK2cy5",
-   "title": "Financial Business Analyst",
-   "company": "Gainwell Technologies LLC",
-   "url": "https://aiapply.co/jobs/HIKCdOv98UK2cy5?l=2250f&utm_source=github&utm_medium=readme&utm_content=HIKCdOv98UK2cy5&utm_job_tier=3&utm_campaign=remote-data-analyst-jobs",
-   "remote": "Fully remote",
-   "states": [],
-   "salary_min": 49400.0,
-   "salary_max": 70600.0,
-   "salary_period": "year",
-   "experience": "Mid",
-   "job_type": "Full-time",
-   "categories": [
-    "Finance & Accounting"
-   ],
-   "skills": [
-    "837 transactions",
-    "Business analysis",
-    "Claims adjudication",
-    "Claims pricing configuration",
-    "Financial processing",
-    "Healthcare claims processing",
-    "Medicaid",
-    "MMIS",
-    "Requirements documentation",
-    "Requirements gathering"
    ],
    "posted": "2026-12-28T00:00:00Z"
   },
@@ -3594,35 +4192,6 @@
    "posted": "2026-12-28T00:00:00Z"
   },
   {
-   "id": "ZuHAvwpxgLvw2kc",
-   "title": "Middle+ Marketing Data Analyst",
-   "company": "Improvado",
-   "url": "https://aiapply.co/jobs/ZuHAvwpxgLvw2kc?l=2250f&utm_source=github&utm_medium=readme&utm_content=ZuHAvwpxgLvw2kc&utm_job_tier=1&utm_campaign=remote-data-analyst-jobs",
-   "remote": "Fully remote",
-   "states": [],
-   "salary_min": 70000.0,
-   "salary_max": 120000.0,
-   "salary_period": "year",
-   "experience": "Mid",
-   "job_type": "Full-time",
-   "categories": [
-    "Data & Analytics"
-   ],
-   "skills": [
-    "Business intelligence",
-    "Data modeling",
-    "dbt",
-    "Git",
-    "Google Analytics",
-    "Looker",
-    "Marketing data analysis",
-    "Power BI",
-    "SQL",
-    "Tableau"
-   ],
-   "posted": "2026-12-28T00:00:00Z"
-  },
-  {
    "id": "aRe1FjIu9DPjIi2",
    "title": "Data Engineer III",
    "company": "RELX",
@@ -3677,61 +4246,6 @@
     "Relational Databases",
     "Snowflake",
     "SQL"
-   ],
-   "posted": "2026-12-28T00:00:00Z"
-  },
-  {
-   "id": "fS8FdX6aTSO7Zzj",
-   "title": "Manager, Operations Analytics & Workforce Strategy",
-   "company": "Fuze Health",
-   "url": "https://aiapply.co/jobs/fS8FdX6aTSO7Zzj?l=2250f&utm_source=github&utm_medium=readme&utm_content=fS8FdX6aTSO7Zzj&utm_job_tier=1&utm_campaign=remote-data-analyst-jobs",
-   "remote": "Fully remote",
-   "states": [
-    "MI",
-    "CT",
-    "TN",
-    "MO",
-    "IL",
-    "TX",
-    "MD",
-    "CO",
-    "AL",
-    "FL",
-    "MN",
-    "KS",
-    "AR",
-    "WV",
-    "AZ",
-    "NH",
-    "OR",
-    "NC",
-    "NM",
-    "OK",
-    "PA",
-    "WI",
-    "GA",
-    "RI",
-    "KY"
-   ],
-   "salary_min": 102400.0,
-   "salary_max": 128000.0,
-   "salary_period": "year",
-   "experience": "Manager",
-   "job_type": "Full-time",
-   "categories": [
-    "Management & Leadership"
-   ],
-   "skills": [
-    "Change management",
-    "Operations management",
-    "Process optimization",
-    "Project management",
-    "Requirements gathering",
-    "Salesforce administration",
-    "Salesforce Health Cloud",
-    "Salesforce Service Cloud",
-    "Team leadership",
-    "Workflow automation"
    ],
    "posted": "2026-12-28T00:00:00Z"
   },
@@ -4206,382 +4720,6 @@
     "SQL"
    ],
    "posted": "2026-12-25T13:39:02Z"
-  },
-  {
-   "id": "yn9ISXw7RruhNlU",
-   "title": "Functional Business Analyst / Product Owner (CMS)",
-   "company": "GDIT",
-   "url": "https://aiapply.co/jobs/yn9ISXw7RruhNlU?l=2250f&utm_source=github&utm_medium=readme&utm_content=yn9ISXw7RruhNlU&utm_job_tier=4&utm_campaign=remote-data-analyst-jobs",
-   "remote": "Fully remote",
-   "states": [
-    "MD"
-   ],
-   "salary_min": 92650.0,
-   "salary_max": 125350.0,
-   "salary_period": "year",
-   "experience": "Senior",
-   "job_type": "Full-time",
-   "categories": [
-    "Technology"
-   ],
-   "skills": [
-    "Business Analysis",
-    "Data Analysis",
-    "Data Mapping",
-    "Functional Interface Design",
-    "Healthcare Claims",
-    "HIGLAS",
-    "Interface Control Documents",
-    "Interface Specifications",
-    "Systems Integration",
-    "X12"
-   ],
-   "posted": "2026-12-25T00:00:00Z"
-  },
-  {
-   "id": "ynCoGow7RruhNlU",
-   "title": "Business Analyst/ Product Owner Senior",
-   "company": "GDIT",
-   "url": "https://aiapply.co/jobs/ynCoGow7RruhNlU?l=2250f&utm_source=github&utm_medium=readme&utm_content=ynCoGow7RruhNlU&utm_job_tier=3&utm_campaign=remote-data-analyst-jobs",
-   "remote": "Fully remote",
-   "states": [
-    "MD"
-   ],
-   "salary_min": 106250.0,
-   "salary_max": 143750.0,
-   "salary_period": "year",
-   "experience": "Senior",
-   "job_type": "Full-time",
-   "categories": [
-    "Technology"
-   ],
-   "skills": [
-    "Acceptance Testing",
-    "Business Analysis",
-    "Data Analysis",
-    "Financial Systems",
-    "Healthcare Claims Processing",
-    "HIGLAS",
-    "Interface Design",
-    "Source-to-Target Mapping",
-    "Systems Integration",
-    "X12"
-   ],
-   "posted": "2026-12-25T00:00:00Z"
-  },
-  {
-   "id": "dfPaDRUdJQVyuvj",
-   "title": "Sr. Business Analyst",
-   "company": "eSimplicity",
-   "url": "https://aiapply.co/jobs/dfPaDRUdJQVyuvj?l=2250f&utm_source=github&utm_medium=readme&utm_content=dfPaDRUdJQVyuvj&utm_job_tier=3&utm_campaign=remote-data-analyst-jobs",
-   "remote": "Fully remote",
-   "states": [],
-   "salary_min": 118200.0,
-   "salary_max": 140000.0,
-   "salary_period": "year",
-   "experience": "Manager",
-   "job_type": "Full-time",
-   "categories": [
-    "Government & Public Sector"
-   ],
-   "skills": [
-    "As-Is/To-Be process modeling",
-    "Business process analysis",
-    "Federal financial management systems",
-    "Functional requirements development",
-    "NIH grants management",
-    "Requirements gathering and documentation",
-    "Stakeholder interviews and facilitation",
-    "Systems integration analysis",
-    "User acceptance testing",
-    "Workflow diagrams"
-   ],
-   "posted": "2026-12-24T19:39:15Z"
-  },
-  {
-   "id": "oGduHTznRNODwmB",
-   "title": "Lead Data Engineer",
-   "company": "eSimplicity",
-   "url": "https://aiapply.co/jobs/oGduHTznRNODwmB?l=2250f&utm_source=github&utm_medium=readme&utm_content=oGduHTznRNODwmB&utm_job_tier=3&utm_campaign=remote-data-analyst-jobs",
-   "remote": "Fully remote",
-   "states": [],
-   "salary_min": 149200.0,
-   "salary_max": 172600.0,
-   "salary_period": "year",
-   "experience": "Senior",
-   "job_type": "Full-time",
-   "categories": [
-    "Technology"
-   ],
-   "skills": [
-    "Canonical data modeling",
-    "Data engineering",
-    "Data modeling",
-    "Dimensional modeling",
-    "Entity resolution",
-    "Property graphs",
-    "Python",
-    "RDF",
-    "Relational data modeling",
-    "Semantic data modeling"
-   ],
-   "posted": "2026-12-24T19:38:03Z"
-  },
-  {
-   "id": "ynCKgJw7RruhNlU",
-   "title": "Senior Business Intelligence Analyst",
-   "company": "Rogue Credit Union",
-   "url": "https://aiapply.co/jobs/ynCKgJw7RruhNlU?l=2250f&utm_source=github&utm_medium=readme&utm_content=ynCKgJw7RruhNlU&utm_job_tier=2&utm_campaign=remote-data-analyst-jobs",
-   "remote": "Fully remote",
-   "states": [
-    "OR",
-    "TX",
-    "VA",
-    "FL",
-    "ID"
-   ],
-   "salary_min": 93737.59,
-   "salary_max": 117171.99,
-   "salary_period": "year",
-   "experience": "Senior",
-   "job_type": "Full-time",
-   "categories": [
-    "Data & Analytics"
-   ],
-   "skills": [
-    "Advanced data analysis",
-    "Business intelligence",
-    "Data transformation",
-    "Data validation and quality",
-    "Forecasting and scenario analysis",
-    "KNIME",
-    "Microsoft Fabric",
-    "Python",
-    "Requirements analysis",
-    "SQL"
-   ],
-   "posted": "2026-12-24T17:44:20Z"
-  },
-  {
-   "id": "X5b7WXf0LmV6Fs4",
-   "title": "Staff Data Scientist (growth-stage startup)",
-   "company": "Jerry.ai",
-   "url": "https://aiapply.co/jobs/X5b7WXf0LmV6Fs4?l=2250f&utm_source=github&utm_medium=readme&utm_content=X5b7WXf0LmV6Fs4&utm_job_tier=3&utm_campaign=remote-data-analyst-jobs",
-   "remote": "Fully remote",
-   "states": [
-    "AZ",
-    "CA",
-    "CO",
-    "FL",
-    "GA",
-    "IL",
-    "MA",
-    "NV",
-    "NJ",
-    "NC",
-    "OR",
-    "TN",
-    "TX",
-    "UT",
-    "VA"
-   ],
-   "salary_min": 200000.0,
-   "salary_max": 230000.0,
-   "salary_period": "year",
-   "experience": "Senior",
-   "job_type": "Full-time",
-   "categories": [
-    "Data & Analytics"
-   ],
-   "skills": [
-    "Business operations",
-    "Data analysis",
-    "Executive communication",
-    "Organizational transformation",
-    "People analytics",
-    "Problem solving",
-    "Python",
-    "SQL",
-    "Stakeholder management",
-    "Strategy development"
-   ],
-   "posted": "2026-12-24T17:37:14Z"
-  },
-  {
-   "id": "iUJvBQlmuFbQSGE",
-   "title": "Sr. Data Scientist II (Remote Eligible)",
-   "company": "Smartsheet",
-   "url": "https://aiapply.co/jobs/iUJvBQlmuFbQSGE?l=2250f&utm_source=github&utm_medium=readme&utm_content=iUJvBQlmuFbQSGE&utm_job_tier=1&utm_campaign=remote-data-analyst-jobs",
-   "remote": "Fully remote",
-   "states": [],
-   "salary_min": 155000.0,
-   "salary_max": 185000.0,
-   "salary_period": "year",
-   "experience": "Senior",
-   "job_type": "Full-time",
-   "categories": [
-    "Data & Analytics"
-   ],
-   "skills": [
-    "A/B Testing",
-    "Data Science",
-    "Data Visualization",
-    "Experimental Design",
-    "Machine Learning",
-    "Predictive Analytics",
-    "Prescriptive Analytics",
-    "Python",
-    "SQL",
-    "Statistics"
-   ],
-   "posted": "2026-12-24T16:53:06Z"
-  },
-  {
-   "id": "Ghfk1nZDN3RWQUM",
-   "title": "DevOps/Data Engineer",
-   "company": "Capital Technology Group",
-   "url": "https://aiapply.co/jobs/Ghfk1nZDN3RWQUM?l=2250f&utm_source=github&utm_medium=readme&utm_content=Ghfk1nZDN3RWQUM&utm_job_tier=1&utm_campaign=remote-data-analyst-jobs",
-   "remote": "Fully remote",
-   "states": [],
-   "salary_min": 110000.0,
-   "salary_max": 130000.0,
-   "salary_period": "year",
-   "experience": "Senior",
-   "job_type": "Full-time",
-   "categories": [
-    "Technology"
-   ],
-   "skills": [
-    "Automated Testing",
-    "AWS",
-    "CI/CD",
-    "Containers",
-    "Data Engineering",
-    "Data Pipelines",
-    "Data Quality Testing",
-    "GitHub Actions",
-    "Infrastructure as Code",
-    "Python"
-   ],
-   "posted": "2026-12-24T16:48:24Z"
-  },
-  {
-   "id": "GhfkurZDN3RWQUM",
-   "title": "Regional Sr. Solutions Architect (AI)",
-   "company": "Trace3",
-   "url": "https://aiapply.co/jobs/GhfkurZDN3RWQUM?l=2250f&utm_source=github&utm_medium=readme&utm_content=GhfkurZDN3RWQUM&utm_job_tier=3&utm_campaign=remote-data-analyst-jobs",
-   "remote": "Fully remote",
-   "states": [],
-   "salary_min": 200000.0,
-   "salary_max": 230000.0,
-   "salary_period": "year",
-   "experience": "Senior",
-   "job_type": "Full-time",
-   "categories": [
-    "Data & Analytics"
-   ],
-   "skills": [
-    "Azure Synapse",
-    "Cloud Architecture",
-    "Data Architecture",
-    "Data Engineering",
-    "Data Modeling",
-    "Databricks",
-    "ETL/ELT",
-    "Google BigQuery",
-    "Microsoft Fabric",
-    "Snowflake"
-   ],
-   "posted": "2026-12-24T16:22:17Z"
-  },
-  {
-   "id": "dfP5MOUdJQVyuvj",
-   "title": "Senior Revenue Analytics Analyst",
-   "company": "GitLab",
-   "url": "https://aiapply.co/jobs/dfP5MOUdJQVyuvj?l=2250f&utm_source=github&utm_medium=readme&utm_content=dfP5MOUdJQVyuvj&utm_job_tier=1&utm_campaign=remote-data-analyst-jobs",
-   "remote": "Fully remote",
-   "states": [],
-   "salary_min": 132000.0,
-   "salary_max": 198000.0,
-   "salary_period": "year",
-   "experience": "Senior",
-   "job_type": "Full-time",
-   "categories": [
-    "Data & Analytics"
-   ],
-   "skills": [
-    "AI agent development",
-    "Analytics engineering",
-    "Claude Code",
-    "Data engineering",
-    "dbt",
-    "GTM analytics",
-    "Python",
-    "Salesforce",
-    "Snowflake",
-    "SQL"
-   ],
-   "posted": "2026-12-24T14:48:59Z"
-  },
-  {
-   "id": "U635b5Op0D9tNk4",
-   "title": "Business Intelligence Developer - CBO IT Security - Full Time - Days",
-   "company": "The Christ Hospital Health Network",
-   "url": "https://aiapply.co/jobs/U635b5Op0D9tNk4?l=2250f&utm_source=github&utm_medium=readme&utm_content=U635b5Op0D9tNk4&utm_job_tier=4&utm_campaign=remote-data-analyst-jobs",
-   "remote": "Fully remote",
-   "states": [
-    "OH"
-   ],
-   "salary_min": null,
-   "salary_max": null,
-   "salary_period": null,
-   "experience": "Mid",
-   "job_type": "Full-time",
-   "categories": [
-    "Data & Analytics"
-   ],
-   "skills": [
-    "Analytics development",
-    "Business intelligence",
-    "Dashboard development",
-    "Data modeling",
-    "Data validation",
-    "Epic Caboodle",
-    "Epic Clarity",
-    "Epic Cogito",
-    "Report development",
-    "T-SQL"
-   ],
-   "posted": "2026-12-24T13:47:57Z"
-  },
-  {
-   "id": "8DVSAanU0Ty6BH4",
-   "title": "Sr HR Analytics Analyst",
-   "company": "Ventura Foods",
-   "url": "https://aiapply.co/jobs/8DVSAanU0Ty6BH4?l=2250f&utm_source=github&utm_medium=readme&utm_content=8DVSAanU0Ty6BH4&utm_job_tier=1&utm_campaign=remote-data-analyst-jobs",
-   "remote": "Fully remote",
-   "states": [],
-   "salary_min": 83166.8,
-   "salary_max": 128891.76,
-   "salary_period": "year",
-   "experience": "Senior",
-   "job_type": "Full-time",
-   "categories": [
-    "Data & Analytics"
-   ],
-   "skills": [
-    "BI Publisher",
-    "Data Modeling",
-    "Data Visualization",
-    "DAX",
-    "HR Analytics",
-    "Oracle HCM Cloud",
-    "OTBI",
-    "Power BI",
-    "Snowflake",
-    "SQL"
-   ],
-   "posted": "2026-12-24T08:00:00Z"
   }
  ]
 }
